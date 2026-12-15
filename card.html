@@ -105,6 +105,8 @@ header .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gol
 .back .line { display: flex; gap: 0.8rem; align-items: baseline; font-size: clamp(0.64rem, 2.4vw, 0.84rem); }
 .back .line .k { font-family: var(--caps); color: var(--gold-d); font-size: clamp(0.5rem, 1.6vw, 0.6rem); letter-spacing: 0.2em; min-width: 4.4em; }
 .back .line .v { color: var(--text); letter-spacing: 0.03em; overflow-wrap: anywhere; word-break: keep-all; }
+.back .qr-foot { display: flex; justify-content: space-between; align-items: flex-end; }
+.back .qr { width: clamp(46px, 13vw, 70px); height: auto; border-radius: 4px; display: block; }
 .back .foot { text-align: right; font-family: var(--caps); color: var(--muted); font-size: clamp(0.5rem, 1.6vw, 0.6rem); letter-spacing: 0.22em; }
 .flip-hint { text-align: center; font-size: 0.74rem; color: var(--muted); margin-bottom: 2.2rem; letter-spacing: 0.06em; }
 .flip-hint .key { display: inline-block; border: 1px solid var(--border); border-radius: 2px; padding: 0.05rem 0.5rem; color: var(--gold); margin: 0 0.2rem; font-family: var(--caps); font-size: 0.66rem; letter-spacing: 0.16em; }
@@ -135,6 +137,14 @@ header .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gol
 .sec-title .gt { display: inline-block; }
 .sec-desc { text-align: center; color: var(--muted); font-size: 0.86rem; line-height: 1.95; margin-bottom: 1.6rem; }
 .sec-desc b { color: var(--text); }
+
+/* ===== LINE QR ===== */
+.line-qr { display: grid; grid-template-columns: 150px 1fr; gap: 1.3rem; align-items: center; border: 1px solid var(--border-2); border-radius: 10px; padding: 1.3rem; margin-bottom: 3rem; background: linear-gradient(160deg, rgba(212,175,106,0.08), rgba(15,26,46,0.5) 60%); }
+.line-qr img { width: 150px; height: 150px; border-radius: 8px; display: block; }
+.line-qr h3 { font-family: var(--serif); font-size: 1.15rem; font-weight: 800; margin-bottom: 0.4rem; }
+.line-qr p { color: #c4c9d4; font-size: 0.8rem; line-height: 1.8; margin-bottom: 0.8rem; }
+.line-qr a { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--gold-l); font-weight: 700; font-size: 0.85rem; text-decoration: none; border: 1px solid var(--border-2); border-radius: 4px; padding: 0.55rem 1rem; }
+@media (max-width: 480px) { .line-qr { grid-template-columns: 1fr; text-align: center; } .line-qr img { margin: 0 auto; width: 170px; height: 170px; } .line-qr .sec-label { text-align: center !important; } }
 
 /* ===== Stats ===== */
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 3rem; }
@@ -269,7 +279,7 @@ footer img { height: 38px; width: auto; display: block; margin: 0 auto 0.6rem; o
           <div class="line"><span class="k">ADDR</span><span class="v">〒220-0004 神奈川県横浜市西区北幸2-10-28</span></div>
           <div class="line"><span class="k">FIELD</span><span class="v">AI業務改善コンサル / 業務自動化 / EC×AI物販</span></div>
         </div>
-        <div class="foot">ISM LLC</div>
+        <div class="foot qr-foot"><span>ISM LLC</span><img class="qr" src="assets/brand/line_qr.png" alt="公式LINE 友だち追加QRコード"></div>
       </div>
     </div>
   </div>
@@ -280,7 +290,6 @@ footer img { height: 38px; width: auto; display: block; margin: 0 auto 0.6rem; o
     <b>無料でAI業務診断を受ける</b>
     <small>ご相談・お見積りは無料 ／ 2営業日以内にご返信</small>
   </a>
-  <a class="btn line-btn" href="https://line.me/R/ti/p/@721esrjd" target="_blank" rel="noopener" onclick="track('line_click')"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.2-3.3 2.2-4.8C22 6.6 17.5 3 12 3z"/></svg>公式LINEで相談する</a>
   <div class="actions">
     <a class="btn" href="mailto:a.maeda@y-ism.llc" onclick="track('email_click')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
@@ -298,6 +307,17 @@ footer img { height: 38px; width: auto; display: block; margin: 0 auto 0.6rem; o
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
       共有
     </button>
+  </div>
+
+  <!-- LINE QR -->
+  <div class="line-qr reveal">
+    <img src="assets/brand/line_qr.png" alt="公式LINE 友だち追加QRコード" width="480" height="480">
+    <div>
+      <div class="sec-label" style="text-align:left;margin-bottom:0.4rem;">OFFICIAL LINE</div>
+      <h3>公式LINEで、気軽に相談。</h3>
+      <p>QRコードを読み取るか、ボタンから友だち追加してください。「これってAI化できる？」の一言からOKです。</p>
+      <a href="https://line.me/R/ti/p/@721esrjd" target="_blank" rel="noopener" onclick="track('line_click_qr')"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.2-3.3 2.2-4.8C22 6.6 17.5 3 12 3z"/></svg>友だち追加する</a>
+    </div>
   </div>
 
   <!-- Stats -->
@@ -372,7 +392,6 @@ footer img { height: 38px; width: auto; display: block; margin: 0 auto 0.6rem; o
     <h2><span class="w">「これってAI化できる？」</span><span class="w gt">その一言から、どうぞ。</span></h2>
     <p>今の業務をお聞きして、減らせる作業と進め方をご提案します。<br>ご相談・お見積りは無料です。</p>
     <a href="index.html#contact" onclick="track('consult_click_bottom')">無料相談フォームへ →</a>
-    <p style="margin:1rem 0 0;font-size:0.8rem;"><a href="https://line.me/R/ti/p/@721esrjd" target="_blank" rel="noopener" onclick="track('line_click_bottom')" style="background:none;color:var(--gold-l);padding:0;text-decoration:underline;font-weight:500;">公式LINEで相談する</a></p>
   </div>
 
   <footer>
