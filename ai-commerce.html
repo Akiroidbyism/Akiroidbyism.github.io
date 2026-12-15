@@ -5,28 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EC × AI物販｜I・S・M合同会社 — 出店ストア一覧</title>
   <meta name="description" content="I・S・M合同会社のEC×AI物販事業。AIリサーチ×自動出品×価格最適化を24時間無人運用。メルカリ・ラクマ・ヤフーフリマ・ヤフオク・メルカリShopsの5プラットフォームで展開中。">
-  <meta property="og:title" content="EC × AI物販 — I・S・M LLC / DIVISION 03 COMMERCE">
+  <meta property="og:title" content="EC × AI物販 — I・S・M LLC / MAIN BUSINESS — EC × AI">
   <meta property="og:description" content="AIリサーチ×自動出品×価格最適化を24時間無人運用。5プラットフォームで展開中の出店ストア一覧。">
   <meta property="og:image" content="https://is-ma.pages.dev/assets/services/ai_consulting.jpg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://is-ma.pages.dev/ai-commerce">
   <link rel="canonical" href="https://is-ma.pages.dev/ai-commerce">
-  <link rel="icon" type="image/jpeg" href="assets/services/ism_emblem.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#0a1120">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 :root {
-  --bg: #04050a;
-  --bg2: #0a0e1c;
-  --cyan: #00e5ff;
-  --violet: #7c5cff;
-  --magenta: #ff4ecd;
-  --gold: #ffd564;
-  --text: #f2f6ff;
-  --muted: #8b96ad;
-  --panel: rgba(255,255,255,0.035);
-  --border: rgba(255,255,255,0.09);
-  --grad: linear-gradient(100deg, var(--cyan), var(--violet) 55%, var(--magenta));
+  --bg: #0a1120;
+  --bg2: #0f1a2e;
+  --cyan: #d4af6a;
+  --violet: #a67c37;
+  --magenta: #f3dfa6;
+  --gold: #f3dfa6;
+  --text: #f4f0e6;
+  --muted: #9aa4b8;
+  --panel: rgba(255,255,255,0.028);
+  --border: rgba(212,175,106,0.16);
+  --grad: linear-gradient(100deg, #a67c37 0%, #f3dfa6 42%, #d4af6a 62%, #a67c37 100%);
 }
 html { scroll-behavior: smooth; }
 body {
@@ -42,8 +44,8 @@ body {
 .bg-grid {
   position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.5;
   background-image:
-    linear-gradient(rgba(124,92,255,0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,229,255,0.05) 1px, transparent 1px);
+    linear-gradient(rgba(166,124,55,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212,175,106,0.05) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
   -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
@@ -54,7 +56,7 @@ body {
 nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  background: rgba(4,5,10,0.72); border-bottom: 1px solid rgba(255,255,255,0.06);
+  background: rgba(10,17,32,0.72); border-bottom: 1px solid rgba(255,255,255,0.06);
 }
 .nav-inner {
   max-width: 1080px; margin: 0 auto; padding: 0.85rem 1.4rem;
@@ -62,30 +64,30 @@ nav {
 }
 .nav-logo {
   display: flex; align-items: center; gap: 0.6rem;
-  font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 0.95rem;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-weight: 700; font-size: 0.95rem;
   color: var(--text); text-decoration: none; letter-spacing: 0.1em;
 }
 .nav-logo img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; }
 .nav-logo b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .nav-links { display: flex; gap: 1.4rem; align-items: center; }
 .nav-links a {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.12em;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.74rem; letter-spacing: 0.12em;
   color: var(--muted); text-decoration: none; transition: color 0.2s;
 }
 .nav-links a:hover { color: var(--cyan); }
-.nav-links a.cta { color: #050810; background: var(--grad); padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; }
-.nav-links a.cta:hover { color: #050810; opacity: 0.9; }
+.nav-links a.cta { color: #1a1206; background: var(--grad); padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; }
+.nav-links a.cta:hover { color: #1a1206; opacity: 0.9; }
 
 /* Hero */
 .page-hero { padding: 8rem 0 2.5rem; text-align: center; }
-.page-hero .kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.32em; color: var(--cyan); margin-bottom: 1rem; }
+.page-hero .kicker { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.74rem; letter-spacing: 0.32em; color: var(--cyan); margin-bottom: 1rem; }
 .page-hero h1 { font-size: clamp(2rem, 6.5vw, 3.2rem); font-weight: 900; margin-bottom: 1rem; }
 .page-hero h1 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .page-hero .sub { color: var(--muted); font-size: 0.92rem; line-height: 2; }
 .page-hero .sub b { color: var(--text); }
 
 section { padding: 3.2rem 0; position: relative; }
-.sec-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.32em; color: var(--cyan); text-align: center; margin-bottom: 0.7rem; }
+.sec-label { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.7rem; letter-spacing: 0.32em; color: var(--cyan); text-align: center; margin-bottom: 0.7rem; }
 .sec-title { text-align: center; font-size: clamp(1.4rem, 4.5vw, 1.9rem); font-weight: 900; margin-bottom: 0.7rem; }
 .sec-title .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .sec-desc { text-align: center; color: var(--muted); font-size: 0.88rem; line-height: 2; margin-bottom: 2.2rem; max-width: 640px; margin-left: auto; margin-right: auto; }
@@ -93,19 +95,19 @@ section { padding: 3.2rem 0; position: relative; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
   padding: 0.8rem 1.7rem; border-radius: 999px; border: 1px solid var(--border);
-  background: var(--panel); color: var(--text); font-family: 'JetBrains Mono', monospace;
+  background: var(--panel); color: var(--text); font-family: 'Cinzel', 'Noto Sans JP', serif;
   font-size: 0.85rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: all 0.22s ease;
 }
-.btn:hover { border-color: rgba(0,229,255,0.6); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(0,229,255,0.14); }
-.btn.primary { background: var(--grad); border: none; color: #050810; }
-.btn.primary:hover { box-shadow: 0 10px 32px rgba(124,92,255,0.4); }
+.btn:hover { border-color: rgba(212,175,106,0.6); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(212,175,106,0.14); }
+.btn.primary { background: var(--grad); border: none; color: #1a1206; }
+.btn.primary:hover { box-shadow: 0 10px 32px rgba(166,124,55,0.4); }
 
 /* Pipeline strip */
 .pipeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; }
 @media (max-width: 860px) { .pipeline { grid-template-columns: repeat(2, 1fr); } }
 .pipe { border: 1px solid var(--border); border-radius: 16px; background: var(--panel); padding: 1.3rem 1.1rem; text-align: center; }
 .pipe .n {
-  font-family: 'Outfit', monospace; font-size: 1.6rem; font-weight: 800;
+  font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 800;
   background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
   margin-bottom: 0.4rem;
 }
@@ -121,7 +123,7 @@ section { padding: 3.2rem 0; position: relative; }
   padding: 1.4rem 1.3rem; overflow: hidden; transition: all 0.25s ease;
 }
 .shop::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent, var(--grad)); opacity: 0.85; }
-.shop:hover { transform: translateY(-4px); border-color: rgba(120,160,255,0.4); box-shadow: 0 16px 44px rgba(0,0,0,0.5); }
+.shop:hover { transform: translateY(-4px); border-color: rgba(212,175,106,0.4); box-shadow: 0 16px 44px rgba(0,0,0,0.5); }
 .shop .head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.7rem; }
 .shop .ic {
   flex: none; width: 38px; height: 38px; border-radius: 10px;
@@ -130,22 +132,22 @@ section { padding: 3.2rem 0; position: relative; }
 }
 .shop .ic svg { width: 20px; height: 20px; }
 .shop h4 { font-size: 1rem; font-weight: 700; line-height: 1.4; }
-.shop .handle { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; letter-spacing: 0.1em; color: var(--muted); }
+.shop .handle { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.64rem; letter-spacing: 0.1em; color: var(--muted); }
 .shop p { color: var(--muted); font-size: 0.8rem; line-height: 1.85; margin-bottom: 0.7rem; }
 .shop .tags { display: flex; gap: 0.4rem; flex-wrap: wrap; }
 .shop .tags span {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.08em; color: #b9c6e2;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.6rem; letter-spacing: 0.08em; color: #d8cfb8;
   background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 5px; padding: 0.2rem 0.5rem;
 }
 .shop .visit {
   position: absolute; top: 1.2rem; right: 1.2rem;
-  font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; letter-spacing: 0.12em; color: var(--cyan);
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.64rem; letter-spacing: 0.12em; color: var(--cyan);
 }
 
 /* CTA strip */
 .cta-strip {
-  text-align: center; border: 1px solid rgba(124,92,255,0.35); border-radius: 20px;
-  background: linear-gradient(135deg, rgba(0,229,255,0.07), rgba(124,92,255,0.08) 50%, rgba(255,78,205,0.07));
+  text-align: center; border: 1px solid rgba(166,124,55,0.35); border-radius: 20px;
+  background: linear-gradient(135deg, rgba(212,175,106,0.07), rgba(166,124,55,0.08) 50%, rgba(243,223,166,0.07));
   padding: 2.2rem 1.5rem;
 }
 .cta-strip h3 { font-size: 1.3rem; font-weight: 900; margin-bottom: 0.5rem; }
@@ -153,7 +155,7 @@ section { padding: 3.2rem 0; position: relative; }
 
 footer {
   border-top: 1px solid rgba(255,255,255,0.06); padding: 2.4rem 1.4rem; text-align: center;
-  color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; line-height: 2.2;
+  color: var(--muted); font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.7rem; letter-spacing: 0.12em; line-height: 2.2;
   position: relative; z-index: 1;
 }
 footer a { color: var(--muted); text-decoration: none; margin: 0 0.6rem; }
@@ -162,6 +164,14 @@ footer a:hover { color: var(--cyan); }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* ===== Brand 2026-12 (navy x gold) ===== */
+h1, h2, h3, h4, .sec-title { font-family: 'Shippori Mincho', 'Noto Serif JP', serif !important; letter-spacing: 0.04em; }
+.nav-logo img { height: 32px !important; width: auto !important; border-radius: 0 !important; }
+.nav-logo span { font-family: 'Cinzel', serif; font-size: 0.74rem; letter-spacing: 0.22em; color: var(--cyan); padding-top: 0.45rem; }
+.btn, .nav-links a.cta, .cta, .submit { border-radius: 4px !important; }
+.btn.primary, .nav-links a.cta { color: #1a1206 !important; }
+[class*="img"] img, .bg-img img { filter: saturate(0.75) sepia(0.18); }
 </style>
 </head>
 <body>
@@ -172,7 +182,7 @@ footer a:hover { color: var(--cyan); }
 
 <nav>
   <div class="nav-inner">
-    <a class="nav-logo" href="index.html"><img src="assets/services/ism_emblem.jpg" alt="I·S·M emblem">I·S·M <b>LLC</b></a>
+    <a class="nav-logo" href="index.html"><img src="assets/brand/ism_logo_nav.png" alt="ISM"><span>LLC</span></a>
     <div class="nav-links">
       <a href="index.html">← HOME</a>
       <a class="cta" href="index.html#contact">CONTACT</a>
@@ -184,7 +194,7 @@ footer a:hover { color: var(--cyan); }
 
   <!-- Page Hero -->
   <header class="page-hero">
-    <div class="kicker">DIVISION 03 — COMMERCE</div>
+    <div class="kicker">MAIN BUSINESS — EC × AI</div>
     <h1>EC × <span class="grad">AI物販</span></h1>
     <p class="sub">
       AIリサーチ × 自動出品 × 価格最適化を<b>24時間無人運用</b>。<br>
@@ -211,10 +221,10 @@ footer a:hover { color: var(--cyan); }
     <h2 class="sec-title reveal">出店<span class="grad">ストア</span></h2>
     <p class="sec-desc reveal">5つのプラットフォームで展開中。<br>カードをクリックすると各ストアが開きます。</p>
     <div class="shops">
-      <a class="shop reveal" href="https://jp.mercari.com/user/profile/358219882" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, #ff5b5b, #ff2d55);">
+      <a class="shop reveal" href="https://jp.mercari.com/user/profile/358219882" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff5b5b" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
           <div>
             <h4>メルカリ</h4>
             <div class="handle">MERCARI / I'sshop</div>
@@ -223,10 +233,10 @@ footer a:hover { color: var(--cyan); }
         <p>メインストア。AI価格最適化による毎日の自動価格改定で、常におすすめ順上位をキープしています。</p>
         <div class="tags"><span>自動価格改定</span><span>自動再出品</span></div>
       </a>
-      <a class="shop reveal" href="https://fril.jp/shop/d157c2d7c81c08379fc5ae38fa38db36" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, #e4405f, #b00040);">
+      <a class="shop reveal" href="https://fril.jp/shop/d157c2d7c81c08379fc5ae38fa38db36" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e4405f" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
           <div>
             <h4>ラクマ</h4>
             <div class="handle">RAKUMA / I'sshop</div>
@@ -235,10 +245,10 @@ footer a:hover { color: var(--cyan); }
         <p>楽天ラクマ店。メルカリと同一の自動運用サイクルで、値下げ・再出品をAIがフル管理しています。</p>
         <div class="tags"><span>自動価格改定</span><span>自動再出品</span></div>
       </a>
-      <a class="shop reveal" href="https://paypayfleamarket.yahoo.co.jp/user/p62991755" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, #ff0033, #ff7a00);">
+      <a class="shop reveal" href="https://paypayfleamarket.yahoo.co.jp/user/p62991755" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff7a00" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
           <div>
             <h4>ヤフーフリマ</h4>
             <div class="handle">YAHOO! FLEA MARKET</div>
@@ -247,10 +257,10 @@ footer a:hover { color: var(--cyan); }
         <p>Yahoo!フリマ(旧PayPayフリマ)店。定期的な自動値下げで回転率を高めています。</p>
         <div class="tags"><span>自動値下げ</span><span>多販路展開</span></div>
       </a>
-      <a class="shop reveal" href="https://auctions.yahoo.co.jp/seller/GFkmXtbbDS9c8jDydJZcztAWTDogc" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, #ffd400, #ff7a00);">
+      <a class="shop reveal" href="https://auctions.yahoo.co.jp/seller/GFkmXtbbDS9c8jDydJZcztAWTDogc" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd400" stroke-width="2"><path d="m14 13-8.5 8.5a2.12 2.12 0 0 1-3-3L11 10"/><path d="m16 16 6 6"/><path d="m8 8 6-6 6 6-6 6z"/></svg></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><path d="m14 13-8.5 8.5a2.12 2.12 0 0 1-3-3L11 10"/><path d="m16 16 6 6"/><path d="m8 8 6-6 6 6-6 6z"/></svg></div>
           <div>
             <h4>ヤフオク!</h4>
             <div class="handle">YAHOO! AUCTIONS</div>
@@ -259,10 +269,10 @@ footer a:hover { color: var(--cyan); }
         <p>オークション形式も活用した販路。フリマと組み合わせて販売機会を最大化しています。</p>
         <div class="tags"><span>オークション</span><span>多販路展開</span></div>
       </a>
-      <a class="shop reveal" href="https://jp.mercari.com/shops/profile/MfjmttCLYfceE7Guu5Ta68" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, #4dc9ff, #2d6bff);">
+      <a class="shop reveal" href="https://jp.mercari.com/shops/profile/MfjmttCLYfceE7Guu5Ta68" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#4dc9ff" stroke-width="2"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m3 9 2.5-5h13L21 9"/><path d="M12 3v6"/></svg></div>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m3 9 2.5-5h13L21 9"/><path d="M12 3v6"/></svg></div>
           <div>
             <h4>メルカリShops</h4>
             <div class="handle">MERCARI SHOPS</div>
@@ -323,14 +333,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y;
         const d2 = dx * dx + dy * dy;
         if (d2 < 16000) {
-          ctx.strokeStyle = 'rgba(0,229,255,' + (0.10 * (1 - d2 / 16000)).toFixed(3) + ')';
+          ctx.strokeStyle = 'rgba(212,175,106,' + (0.10 * (1 - d2 / 16000)).toFixed(3) + ')';
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke();
         }
       }
     }
     for (const p of pts) {
-      ctx.fillStyle = 'rgba(124,92,255,0.5)';
+      ctx.fillStyle = 'rgba(166,124,55,0.5)';
       ctx.beginPath(); ctx.arc(p.x, p.y, 1.3, 0, Math.PI * 2); ctx.fill();
     }
     if (!reduced) requestAnimationFrame(step);

@@ -5,28 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>システム開発｜I・S・M合同会社 — EA開発・業務自動化・AIエージェント</title>
   <meta name="description" content="I・S・M合同会社のシステム開発事業。FX自動売買EA(MT4/MT5)の設計・開発・バックテスト検証、業務自動化ツール、データ収集、AIエージェント開発まで。要件定義から運用まで一気通貫で構築します。">
-  <meta property="og:title" content="システム開発 — I・S・M LLC / DIVISION 02 SYSTEM">
+  <meta property="og:title" content="システム開発 — I・S・M LLC / CASE 02 SYSTEM">
   <meta property="og:description" content="FX自動売買EA開発・業務自動化・AIエージェント開発。要件定義から運用まで一気通貫で構築。">
   <meta property="og:image" content="https://is-ma.pages.dev/assets/services/automation.jpg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://is-ma.pages.dev/ai-system">
   <link rel="canonical" href="https://is-ma.pages.dev/ai-system">
-  <link rel="icon" type="image/jpeg" href="assets/services/ism_emblem.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#0a1120">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 :root {
-  --bg: #04050a;
-  --bg2: #0a0e1c;
-  --cyan: #00e5ff;
-  --violet: #7c5cff;
-  --magenta: #ff4ecd;
-  --gold: #ffd564;
-  --text: #f2f6ff;
-  --muted: #8b96ad;
-  --panel: rgba(255,255,255,0.035);
-  --border: rgba(255,255,255,0.09);
-  --grad: linear-gradient(100deg, var(--cyan), var(--violet) 55%, var(--magenta));
+  --bg: #0a1120;
+  --bg2: #0f1a2e;
+  --cyan: #d4af6a;
+  --violet: #a67c37;
+  --magenta: #f3dfa6;
+  --gold: #f3dfa6;
+  --text: #f4f0e6;
+  --muted: #9aa4b8;
+  --panel: rgba(255,255,255,0.028);
+  --border: rgba(212,175,106,0.16);
+  --grad: linear-gradient(100deg, #a67c37 0%, #f3dfa6 42%, #d4af6a 62%, #a67c37 100%);
 }
 html { scroll-behavior: smooth; }
 body {
@@ -42,8 +44,8 @@ body {
 .bg-grid {
   position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.5;
   background-image:
-    linear-gradient(rgba(124,92,255,0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,229,255,0.05) 1px, transparent 1px);
+    linear-gradient(rgba(166,124,55,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212,175,106,0.05) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
   -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
@@ -54,7 +56,7 @@ body {
 nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  background: rgba(4,5,10,0.72); border-bottom: 1px solid rgba(255,255,255,0.06);
+  background: rgba(10,17,32,0.72); border-bottom: 1px solid rgba(255,255,255,0.06);
 }
 .nav-inner {
   max-width: 1080px; margin: 0 auto; padding: 0.85rem 1.4rem;
@@ -62,30 +64,30 @@ nav {
 }
 .nav-logo {
   display: flex; align-items: center; gap: 0.6rem;
-  font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 0.95rem;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-weight: 700; font-size: 0.95rem;
   color: var(--text); text-decoration: none; letter-spacing: 0.1em;
 }
 .nav-logo img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; }
 .nav-logo b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .nav-links { display: flex; gap: 1.4rem; align-items: center; }
 .nav-links a {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.12em;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.74rem; letter-spacing: 0.12em;
   color: var(--muted); text-decoration: none; transition: color 0.2s;
 }
 .nav-links a:hover { color: var(--cyan); }
-.nav-links a.cta { color: #050810; background: var(--grad); padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; }
-.nav-links a.cta:hover { color: #050810; opacity: 0.9; }
+.nav-links a.cta { color: #1a1206; background: var(--grad); padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; }
+.nav-links a.cta:hover { color: #1a1206; opacity: 0.9; }
 
 /* Hero */
 .page-hero { padding: 8rem 0 2.5rem; text-align: center; }
-.page-hero .kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.32em; color: var(--cyan); margin-bottom: 1rem; }
+.page-hero .kicker { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.74rem; letter-spacing: 0.32em; color: var(--cyan); margin-bottom: 1rem; }
 .page-hero h1 { font-size: clamp(2rem, 6.5vw, 3.2rem); font-weight: 900; margin-bottom: 1rem; }
 .page-hero h1 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .page-hero .sub { color: var(--muted); font-size: 0.92rem; line-height: 2; }
 .page-hero .sub b { color: var(--text); }
 
 section { padding: 3.2rem 0; position: relative; }
-.sec-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.32em; color: var(--cyan); text-align: center; margin-bottom: 0.7rem; }
+.sec-label { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.7rem; letter-spacing: 0.32em; color: var(--cyan); text-align: center; margin-bottom: 0.7rem; }
 .sec-title { text-align: center; font-size: clamp(1.4rem, 4.5vw, 1.9rem); font-weight: 900; margin-bottom: 0.7rem; }
 .sec-title .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .sec-desc { text-align: center; color: var(--muted); font-size: 0.88rem; line-height: 2; margin-bottom: 2.2rem; max-width: 640px; margin-left: auto; margin-right: auto; }
@@ -93,12 +95,12 @@ section { padding: 3.2rem 0; position: relative; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
   padding: 0.8rem 1.7rem; border-radius: 999px; border: 1px solid var(--border);
-  background: var(--panel); color: var(--text); font-family: 'JetBrains Mono', monospace;
+  background: var(--panel); color: var(--text); font-family: 'Cinzel', 'Noto Sans JP', serif;
   font-size: 0.85rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: all 0.22s ease;
 }
-.btn:hover { border-color: rgba(0,229,255,0.6); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(0,229,255,0.14); }
-.btn.primary { background: var(--grad); border: none; color: #050810; }
-.btn.primary:hover { box-shadow: 0 10px 32px rgba(124,92,255,0.4); }
+.btn:hover { border-color: rgba(212,175,106,0.6); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(212,175,106,0.14); }
+.btn.primary { background: var(--grad); border: none; color: #1a1206; }
+.btn.primary:hover { box-shadow: 0 10px 32px rgba(166,124,55,0.4); }
 
 /* Capability cards */
 .caps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; }
@@ -108,14 +110,14 @@ section { padding: 3.2rem 0; position: relative; }
   padding: 1.5rem 1.4rem; overflow: hidden; transition: all 0.25s ease;
 }
 .cap::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent, var(--grad)); opacity: 0.85; }
-.cap:hover { transform: translateY(-4px); border-color: rgba(120,160,255,0.4); box-shadow: 0 16px 44px rgba(0,0,0,0.5); }
+.cap:hover { transform: translateY(-4px); border-color: rgba(212,175,106,0.4); box-shadow: 0 16px 44px rgba(0,0,0,0.5); }
 .cap .icon {
   width: 44px; height: 44px; border-radius: 11px; display: flex; align-items: center; justify-content: center;
   background: rgba(255,255,255,0.05); border: 1px solid var(--border); margin-bottom: 0.95rem;
 }
 .cap .icon svg { width: 22px; height: 22px; }
 .cap h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.15rem; }
-.cap .en { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.22em; color: var(--muted); margin-bottom: 0.65rem; }
+.cap .en { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.6rem; letter-spacing: 0.22em; color: var(--muted); margin-bottom: 0.65rem; }
 .cap p { color: var(--muted); font-size: 0.82rem; line-height: 1.85; }
 
 /* Flow */
@@ -123,7 +125,7 @@ section { padding: 3.2rem 0; position: relative; }
 @media (max-width: 860px) { .flow { grid-template-columns: repeat(2, 1fr); } }
 .fstep { border: 1px solid var(--border); border-radius: 16px; background: var(--panel); padding: 1.3rem 1rem; }
 .fstep .n {
-  font-family: 'Outfit', monospace; font-size: 1.6rem; font-weight: 800;
+  font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 800;
   background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 0.4rem;
 }
 .fstep h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.35rem; }
@@ -132,14 +134,14 @@ section { padding: 3.2rem 0; position: relative; }
 /* Tech stack */
 .tech { display: flex; flex-wrap: wrap; gap: 0.55rem; justify-content: center; }
 .tech span {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.06em; color: #c4d2ec;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.74rem; letter-spacing: 0.06em; color: #c4d2ec;
   background: var(--panel); border: 1px solid var(--border); border-radius: 999px; padding: 0.5rem 1.1rem;
 }
 
 /* CTA strip */
 .cta-strip {
-  text-align: center; border: 1px solid rgba(124,92,255,0.35); border-radius: 20px;
-  background: linear-gradient(135deg, rgba(0,229,255,0.07), rgba(124,92,255,0.08) 50%, rgba(255,78,205,0.07));
+  text-align: center; border: 1px solid rgba(166,124,55,0.35); border-radius: 20px;
+  background: linear-gradient(135deg, rgba(212,175,106,0.07), rgba(166,124,55,0.08) 50%, rgba(243,223,166,0.07));
   padding: 2.2rem 1.5rem;
 }
 .cta-strip h3 { font-size: 1.3rem; font-weight: 900; margin-bottom: 0.5rem; }
@@ -153,7 +155,7 @@ section { padding: 3.2rem 0; position: relative; }
 
 footer {
   border-top: 1px solid rgba(255,255,255,0.06); padding: 2.4rem 1.4rem; text-align: center;
-  color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; line-height: 2.2;
+  color: var(--muted); font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.7rem; letter-spacing: 0.12em; line-height: 2.2;
   position: relative; z-index: 1;
 }
 footer a { color: var(--muted); text-decoration: none; margin: 0 0.6rem; }
@@ -162,6 +164,14 @@ footer a:hover { color: var(--cyan); }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* ===== Brand 2026-12 (navy x gold) ===== */
+h1, h2, h3, h4, .sec-title { font-family: 'Shippori Mincho', 'Noto Serif JP', serif !important; letter-spacing: 0.04em; }
+.nav-logo img { height: 32px !important; width: auto !important; border-radius: 0 !important; }
+.nav-logo span { font-family: 'Cinzel', serif; font-size: 0.74rem; letter-spacing: 0.22em; color: var(--cyan); padding-top: 0.45rem; }
+.btn, .nav-links a.cta, .cta, .submit { border-radius: 4px !important; }
+.btn.primary, .nav-links a.cta { color: #1a1206 !important; }
+[class*="img"] img, .bg-img img { filter: saturate(0.75) sepia(0.18); }
 </style>
 </head>
 <body>
@@ -172,7 +182,7 @@ footer a:hover { color: var(--cyan); }
 
 <nav>
   <div class="nav-inner">
-    <a class="nav-logo" href="index.html"><img src="assets/services/ism_emblem.jpg" alt="I·S·M emblem">I·S·M <b>LLC</b></a>
+    <a class="nav-logo" href="index.html"><img src="assets/brand/ism_logo_nav.png" alt="ISM"><span>LLC</span></a>
     <div class="nav-links">
       <a href="index.html">← HOME</a>
       <a class="cta" href="index.html#contact">CONTACT</a>
@@ -184,7 +194,7 @@ footer a:hover { color: var(--cyan); }
 
   <!-- Page Hero -->
   <header class="page-hero">
-    <div class="kicker">DIVISION 02 — SYSTEM</div>
+    <div class="kicker">CASE 02 — SYSTEM</div>
     <h1>システム<span class="grad">開発</span></h1>
     <p class="sub">
       FX自動売買EA(MT4/MT5)から業務自動化ツール、AIエージェントまで。<br>
@@ -198,26 +208,26 @@ footer a:hover { color: var(--cyan); }
     <h2 class="sec-title reveal">開発<span class="grad">領域</span></h2>
     <p class="sec-desc reveal">自社事業(音楽・EC)を支える自動化基盤を、すべて内製で開発・運用しています。<br>その実装力を、そのまま受託開発でも提供します。</p>
     <div class="caps">
-      <div class="cap reveal" style="--accent: linear-gradient(90deg, var(--cyan), #34f5a4);">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg></div>
+      <div class="cap reveal" style="--accent: var(--grad);">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg></div>
         <h3>FX自動売買EA開発</h3>
         <div class="en">EXPERT ADVISOR</div>
         <p>MQL4/MQL5でのEA設計・開発・改修。東京レンジ／ロンドンブレイクアウト等の戦略実装と、10年超のヒストリカルデータによるバックテスト検証、VPSでの自動運用まで対応します。</p>
       </div>
-      <div class="cap reveal" style="--accent: linear-gradient(90deg, var(--violet), var(--magenta));">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#7c5cff" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+      <div class="cap reveal" style="--accent: var(--grad);">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
         <h3>業務自動化ツール</h3>
         <div class="en">AUTOMATION TOOLS</div>
         <p>定型業務の自動化スクリプト・常駐ツールの開発。出品・価格改定・スケジュール実行など、人手の作業を24時間無人で回す仕組みを構築します。</p>
       </div>
-      <div class="cap reveal" style="--accent: linear-gradient(90deg, #ffd564, #ff7a6e);">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd564" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div>
+      <div class="cap reveal" style="--accent: var(--grad);">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div>
         <h3>データ収集・解析</h3>
         <div class="en">DATA / SCRAPING</div>
         <p>Webスクレイピング・API連携によるデータ収集と、価格・需要分析のパイプライン構築。市場リサーチや意思決定を支えるデータ基盤を整えます。</p>
       </div>
-      <div class="cap reveal" style="--accent: linear-gradient(90deg, var(--cyan), var(--violet));">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg></div>
+      <div class="cap reveal" style="--accent: var(--grad);">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="2"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg></div>
         <h3>AIエージェント開発</h3>
         <div class="en">AI AGENTS</div>
         <p>LLMを組み込んだ自律エージェント・自動化ワークフローの設計実装。判断を含む業務をAIに任せ、運用を継続的に改善する仕組みをつくります。</p>
@@ -309,14 +319,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y;
         const d2 = dx * dx + dy * dy;
         if (d2 < 16000) {
-          ctx.strokeStyle = 'rgba(0,229,255,' + (0.10 * (1 - d2 / 16000)).toFixed(3) + ')';
+          ctx.strokeStyle = 'rgba(212,175,106,' + (0.10 * (1 - d2 / 16000)).toFixed(3) + ')';
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke();
         }
       }
     }
     for (const p of pts) {
-      ctx.fillStyle = 'rgba(124,92,255,0.5)';
+      ctx.fillStyle = 'rgba(166,124,55,0.5)';
       ctx.beginPath(); ctx.arc(p.x, p.y, 1.3, 0, Math.PI * 2); ctx.fill();
     }
     if (!reduced) requestAnimationFrame(step);

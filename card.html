@@ -4,280 +4,194 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>I·S·M LLC — 前田 顕 / AI-Driven Business Studio</title>
-<meta property="og:title" content="I·S·M LLC — 前田 顕 / AI-Driven Business Studio">
-<meta property="og:description" content="AIで事業をつくる。音楽制作 × システム開発(EA) × EC×AI物販 — 業務改善・WEB制作・マーケティングまで、AIでできることすべてを。">
-<meta property="og:image" content="https://is-ma.pages.dev/assets/isma/Icea_Sylas_duo.jpg">
+<meta name="theme-color" content="#0a1120">
+<title>前田 顕｜I・S・M合同会社 — AI業務改善・AI導入コンサルティング</title>
+<meta property="og:title" content="前田 顕｜I・S・M合同会社 — デジタル名刺">
+<meta property="og:description" content="AI業務改善・AI導入コンサルティング。自社EC物販を5販路・24時間AIで自動運用している実践ノウハウで、御社の業務を減らします。">
+<meta property="og:image" content="https://is-ma.pages.dev/assets/brand/ogp.jpg">
 <meta property="og:type" content="profile">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@300;600;800&display=swap" rel="stylesheet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://is-ma.pages.dev/assets/brand/ogp.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 :root {
-  --bg: #04050a;
-  --bg2: #0a0e1c;
-  --cyan: #00e5ff;
-  --violet: #7c5cff;
-  --magenta: #ff4ecd;
-  --gold: #ffd564;
-  --text: #f2f6ff;
-  --muted: #8b96ad;
-  --panel: rgba(255,255,255,0.035);
-  --border: rgba(255,255,255,0.09);
-  --grad: linear-gradient(100deg, var(--cyan), var(--violet) 55%, var(--magenta));
+  --bg: #0a1120;
+  --bg2: #0f1a2e;
+  --gold: #d4af6a;
+  --gold-l: #f3dfa6;
+  --gold-d: #a67c37;
+  --text: #f4f0e6;
+  --muted: #9aa4b8;
+  --panel: rgba(255,255,255,0.028);
+  --panel-2: rgba(212,175,106,0.05);
+  --border: rgba(212,175,106,0.16);
+  --border-2: rgba(212,175,106,0.38);
+  --grad: linear-gradient(100deg, #a67c37 0%, #f3dfa6 42%, #d4af6a 62%, #a67c37 100%);
+  --serif: 'Shippori Mincho', 'Noto Serif JP', serif;
+  --latin: 'Cormorant Garamond', 'Shippori Mincho', serif;
+  --caps: 'Cinzel', 'Noto Sans JP', serif;
 }
 html { scroll-behavior: smooth; }
-body {
-  font-family: 'Noto Sans JP', sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  min-height: 100vh;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-}
-/* ===== Background FX ===== */
-#bg-canvas { position: fixed; inset: 0; z-index: 0; opacity: 0.55; }
-.bg-glow {
-  position: fixed; z-index: 0; pointer-events: none;
-  width: 70vmax; height: 70vmax; border-radius: 50%;
-  filter: blur(90px); opacity: 0.14;
-}
-.bg-glow.g1 { top: -30vmax; left: -20vmax; background: radial-gradient(circle, var(--cyan), transparent 60%); }
-.bg-glow.g2 { bottom: -35vmax; right: -25vmax; background: radial-gradient(circle, var(--violet), transparent 60%); }
+body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.gt { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.w { display: inline-block; }
+
+/* ===== Background ===== */
+#bg-canvas { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+.bg-glow { position: fixed; z-index: 0; pointer-events: none; width: 70vmax; height: 70vmax; border-radius: 50%; filter: blur(100px); }
+.bg-glow.g1 { top: -40vmax; left: 50%; transform: translateX(-50%); background: radial-gradient(circle, rgba(212,175,106,0.14), transparent 62%); }
+.bg-glow.g2 { bottom: -40vmax; right: -30vmax; background: radial-gradient(circle, rgba(40,72,140,0.28), transparent 62%); }
 .bg-grid {
-  position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.5;
-  background-image:
-    linear-gradient(rgba(124,92,255,0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,229,255,0.05) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
-  -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(212,175,106,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(212,175,106,0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 90% 50% at 90% 0%, black 15%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 50% at 90% 0%, black 15%, transparent 75%);
 }
-.wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 2.2rem 1.2rem 4rem; }
+.wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 1.6rem 1.2rem 4rem; }
 
 /* ===== Header ===== */
-header {
-  display: flex; align-items: center; justify-content: space-between;
-  font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
-  letter-spacing: 0.12em; color: var(--muted); margin-bottom: 3rem;
-}
-header .logo { color: var(--text); font-weight: 700; }
-header .logo b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-header .status { display: flex; align-items: center; gap: 0.45rem; }
-header .dot {
-  width: 7px; height: 7px; border-radius: 50%; background: #34f5a4;
-  box-shadow: 0 0 10px #34f5a4; animation: pulse 2.2s infinite;
-}
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 2.6rem; }
+header .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+header .logo img { height: 32px; width: auto; display: block; }
+header .logo span { font-family: var(--caps); font-size: 0.74rem; letter-spacing: 0.22em; color: var(--gold); padding-top: 0.45rem; }
+header .status { display: flex; align-items: center; gap: 0.45rem; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; letter-spacing: 0.16em; color: var(--muted); }
+header .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px var(--gold); animation: pulse 2.4s infinite; }
 @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
 
 /* ===== Hero ===== */
-.hero { text-align: center; margin-bottom: 3rem; }
-.hero .kicker {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.32em;
-  color: var(--cyan); margin-bottom: 1.1rem;
-}
-.hero h1 {
-  font-family: 'Outfit', 'Noto Sans JP', sans-serif;
-  font-size: clamp(2.3rem, 8vw, 3.6rem); font-weight: 800; line-height: 1.12;
-  letter-spacing: 0.01em; margin-bottom: 1rem;
-}
-.hero h1 .grad {
-  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
-  background-size: 200% auto; animation: shine 5s linear infinite;
-}
+.hero { text-align: center; margin-bottom: 2.2rem; }
+.hero .kicker { font-family: var(--caps); font-size: 0.72rem; letter-spacing: 0.32em; color: var(--gold); margin-bottom: 1rem; }
+.hero h1 { font-family: var(--serif); font-weight: 800; font-size: clamp(1.75rem, 6.4vw, 2.6rem); line-height: 1.45; letter-spacing: 0.04em; margin-bottom: 0.9rem; }
+.hero h1 .gt { background-size: 200% auto; animation: shine 7s linear infinite; }
 @keyframes shine { to { background-position: 200% center; } }
-.hero h1 .w { display: inline-block; }
-.hero .sub { color: var(--muted); font-size: 0.95rem; line-height: 1.9; }
-.hero .sub b { color: var(--text); font-weight: 700; }
+.hero .sub { color: #c4c9d4; font-size: 0.9rem; line-height: 1.95; }
+.hero .sub b { color: var(--gold-l); }
 
 /* ===== Flip Card ===== */
-.card-stage {
-  perspective: 1600px; margin: 2.6rem auto 0.9rem;
-  width: 100%; max-width: 560px; aspect-ratio: 1075 / 650; cursor: pointer;
-}
-.card {
-  position: relative; width: 100%; height: 100%;
-  transform-style: preserve-3d;
-  transition: transform 0.9s cubic-bezier(0.4, 0.0, 0.2, 1);
-}
+.card-stage { perspective: 1600px; margin: 0 auto 0.9rem; width: 100%; max-width: 560px; aspect-ratio: 91 / 55; cursor: pointer; }
+.card { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.9s cubic-bezier(0.4, 0.0, 0.2, 1); }
 .card.flipped { transform: rotateY(180deg); }
 .face {
-  position: absolute; inset: 0; backface-visibility: hidden;
-  border-radius: 16px; overflow: hidden;
-  background:
-    radial-gradient(120% 160% at 0% 0%, rgba(0,229,255,0.13), transparent 50%),
-    radial-gradient(120% 160% at 100% 100%, rgba(124,92,255,0.16), transparent 50%),
-    linear-gradient(160deg, #0c1020, #070a14);
-  border: 1px solid rgba(120,160,255,0.22);
-  box-shadow: 0 30px 90px rgba(0,0,0,0.75), 0 0 60px rgba(0,229,255,0.07);
+  position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  border-radius: 12px; overflow: hidden;
+  background: radial-gradient(120% 140% at 100% 0%, rgba(212,175,106,0.10), transparent 55%), linear-gradient(160deg, #111c33, #0a1120 70%);
+  border: 1px solid var(--border-2);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.7), 0 0 50px rgba(212,175,106,0.08);
   display: flex; flex-direction: column; justify-content: space-between;
-  padding: clamp(1.1rem, 4vw, 1.9rem);
+  padding: clamp(1rem, 4.2vw, 1.8rem);
 }
-.face::after {
-  content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.05) 45%, transparent 60%);
-}
+.face::before { content: ''; position: absolute; inset: 7px; border: 1px solid rgba(212,175,106,0.18); border-radius: 8px; pointer-events: none; }
+.face::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 32%, rgba(243,223,166,0.07) 46%, transparent 60%); }
+.face .waves { position: absolute; right: 0; bottom: 0; width: 78%; height: 70%; pointer-events: none; }
+.face > *:not(.waves) { position: relative; z-index: 1; }
 .face .row { display: flex; justify-content: space-between; align-items: flex-start; }
-.face .mono { font-family: 'JetBrains Mono', monospace; }
-.front .brand { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.2rem, 4vw, 1.7rem); letter-spacing: 0.04em; }
-.front .brand span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.front .chip {
-  font-size: 0.6rem; letter-spacing: 0.22em; color: var(--cyan);
-  border: 1px solid rgba(0,229,255,0.35); border-radius: 999px; padding: 0.25rem 0.7rem;
-}
-.front .name-block { text-align: left; }
-.front .name-jp { font-size: clamp(1.5rem, 5.5vw, 2.2rem); font-weight: 900; letter-spacing: 0.12em; }
-.front .name-en { font-size: 0.78rem; letter-spacing: 0.3em; color: var(--muted); margin-top: 0.3rem; }
-.front .role { font-size: 0.74rem; color: var(--cyan); letter-spacing: 0.14em; margin-top: 0.55rem; }
-.front .foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 0.6rem; color: var(--muted); font-size: 0.62rem; letter-spacing: 0.18em; }
-.front .foot > span { white-space: nowrap; }
-.front .pillars { display: flex; gap: 0.5rem; flex-wrap: wrap; }
-.front .pillars span {
-  font-size: 0.58rem; letter-spacing: 0.1em; color: #b9c6e2;
-  background: rgba(255,255,255,0.05); border: 1px solid var(--border);
-  border-radius: 5px; padding: 0.22rem 0.5rem;
-}
+.front .brand img { height: clamp(34px, 9vw, 52px); width: auto; display: block; }
+.front .chip { font-family: var(--caps); font-size: clamp(0.5rem, 1.6vw, 0.6rem); letter-spacing: 0.2em; color: var(--gold); border: 1px solid var(--border-2); border-radius: 2px; padding: 0.25rem 0.6rem; white-space: nowrap; }
+.front .role { font-size: clamp(0.62rem, 2.2vw, 0.76rem); color: var(--gold-l); letter-spacing: 0.08em; margin-bottom: 0.35rem; }
+.front .name-jp { font-family: var(--serif); font-size: clamp(1.5rem, 6.2vw, 2.3rem); font-weight: 800; letter-spacing: 0.22em; line-height: 1.2; }
+.front .name-en { font-family: var(--caps); font-size: clamp(0.56rem, 2vw, 0.72rem); letter-spacing: 0.34em; color: var(--muted); margin-top: 0.35rem; }
+.front .foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 0.6rem; font-family: var(--caps); color: var(--muted); font-size: clamp(0.5rem, 1.7vw, 0.62rem); letter-spacing: 0.16em; }
+.front .company { font-family: var(--serif); font-size: clamp(0.66rem, 2.3vw, 0.82rem); letter-spacing: 0.14em; color: var(--text); }
 .back { transform: rotateY(180deg); }
-.back .title { font-size: 0.62rem; letter-spacing: 0.3em; color: var(--cyan); }
-.back .lines { display: grid; gap: 0.55rem; }
-.back .line { display: flex; gap: 0.8rem; align-items: baseline; font-size: clamp(0.7rem, 2.6vw, 0.85rem); }
-.back .line .k { color: var(--muted); font-size: 0.58rem; letter-spacing: 0.2em; min-width: 4.6em; }
+.back .title { font-family: var(--caps); font-size: clamp(0.56rem, 1.8vw, 0.66rem); letter-spacing: 0.3em; color: var(--gold); }
+.back .mini { height: clamp(22px, 6vw, 32px); width: auto; }
+.back .lines { display: grid; gap: clamp(0.3rem, 1.4vw, 0.55rem); }
+.back .line { display: flex; gap: 0.8rem; align-items: baseline; font-size: clamp(0.64rem, 2.4vw, 0.84rem); }
+.back .line .k { font-family: var(--caps); color: var(--gold-d); font-size: clamp(0.5rem, 1.6vw, 0.6rem); letter-spacing: 0.2em; min-width: 4.4em; }
 .back .line .v { color: var(--text); letter-spacing: 0.03em; overflow-wrap: anywhere; word-break: keep-all; }
-.back .foot { text-align: right; color: var(--muted); font-size: 0.6rem; letter-spacing: 0.22em; }
-.flip-hint {
-  text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem;
-  color: var(--muted); margin-bottom: 2.6rem; letter-spacing: 0.08em;
-}
-.flip-hint .key {
-  display: inline-block; border: 1px solid var(--border); border-radius: 4px;
-  padding: 0.08rem 0.5rem; color: var(--cyan); margin: 0 0.2rem;
-}
+.back .foot { text-align: right; font-family: var(--caps); color: var(--muted); font-size: clamp(0.5rem, 1.6vw, 0.6rem); letter-spacing: 0.22em; }
+.flip-hint { text-align: center; font-size: 0.74rem; color: var(--muted); margin-bottom: 2.2rem; letter-spacing: 0.06em; }
+.flip-hint .key { display: inline-block; border: 1px solid var(--border); border-radius: 2px; padding: 0.05rem 0.5rem; color: var(--gold); margin: 0 0.2rem; font-family: var(--caps); font-size: 0.66rem; letter-spacing: 0.16em; }
 
-/* ===== Action Buttons ===== */
-.actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.7rem; margin-bottom: 3.2rem; }
+/* ===== Actions ===== */
+.consult {
+  display: flex; flex-direction: column; align-items: center; gap: 0.15rem; text-decoration: none;
+  background: var(--grad); background-size: 160% auto; color: #1a1206; border-radius: 6px; padding: 1.05rem 1rem; margin-bottom: 0.7rem;
+  box-shadow: 0 10px 34px rgba(212,175,106,0.25); transition: all 0.25s ease;
+}
+.consult:hover { background-position: right center; transform: translateY(-2px); }
+.consult b { font-size: 1.05rem; letter-spacing: 0.08em; }
+.consult small { font-size: 0.72rem; opacity: 0.8; }
+.actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin-bottom: 3rem; }
+@media (max-width: 560px) { .actions { grid-template-columns: repeat(2, 1fr); } }
 .btn {
-  position: relative; display: flex; align-items: center; justify-content: center; gap: 0.5rem;
-  padding: 0.95rem 1rem; border-radius: 12px;
-  border: 1px solid var(--border); background: var(--panel); color: var(--text);
-  font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; font-weight: 700;
-  text-decoration: none; cursor: pointer; transition: all 0.22s ease;
+  display: flex; align-items: center; justify-content: center; gap: 0.45rem; padding: 0.85rem 0.6rem; border-radius: 6px;
+  border: 1px solid var(--border-2); background: rgba(10,17,32,0.5); color: var(--gold-l);
+  font-family: 'Noto Sans JP', sans-serif; font-size: 0.82rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: all 0.22s ease;
 }
 .btn svg { width: 16px; height: 16px; flex: none; }
-.btn:hover { border-color: rgba(0,229,255,0.6); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(0,229,255,0.14); background: rgba(0,229,255,0.06); }
-.btn.primary { background: var(--grad); border: none; color: #050810; }
-.btn.primary:hover { box-shadow: 0 8px 30px rgba(124,92,255,0.4); }
+.btn:hover { border-color: var(--gold); transform: translateY(-2px); background: var(--panel-2); }
 
 /* ===== Sections ===== */
-.sec-label {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.32em;
-  color: var(--cyan); text-align: center; margin-bottom: 0.7rem;
-}
-.sec-title { text-align: center; font-size: clamp(1.4rem, 5vw, 1.9rem); font-weight: 900; margin-bottom: 0.6rem; }
-.sec-title .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.sec-desc { text-align: center; color: var(--muted); font-size: 0.86rem; line-height: 1.9; margin-bottom: 1.8rem; }
-
-/* ===== Service Grid ===== */
-.services { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-bottom: 1rem; }
-@media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
-.svc {
-  position: relative; border: 1px solid var(--border); border-radius: 14px;
-  background: var(--panel); padding: 1.3rem 1.2rem; overflow: hidden;
-  transition: all 0.25s ease;
-}
-.svc::before {
-  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
-  background: var(--accent, var(--grad)); opacity: 0.85;
-}
-.svc:hover { transform: translateY(-3px); border-color: rgba(120,160,255,0.35); box-shadow: 0 14px 40px rgba(0,0,0,0.45); }
-.svc .icon {
-  width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center;
-  background: rgba(255,255,255,0.05); border: 1px solid var(--border); margin-bottom: 0.85rem;
-}
-.svc .icon svg { width: 20px; height: 20px; }
-.svc h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.15rem; }
-.svc .en { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.22em; color: var(--muted); margin-bottom: 0.6rem; }
-.svc p { color: var(--muted); font-size: 0.8rem; line-height: 1.75; }
-.svc.main { grid-column: span 1; }
-.more-note {
-  text-align: center; color: var(--muted); font-size: 0.82rem; line-height: 1.9;
-  border: 1px dashed rgba(120,160,255,0.3); border-radius: 12px; padding: 1rem 1.2rem; margin-bottom: 3.2rem;
-}
-.more-note b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+.sec-label { font-family: var(--caps); font-size: 0.7rem; letter-spacing: 0.34em; color: var(--gold); text-align: center; margin-bottom: 0.7rem; }
+.sec-title { font-family: var(--serif); text-align: center; font-size: clamp(1.35rem, 5vw, 1.85rem); font-weight: 800; letter-spacing: 0.05em; margin-bottom: 0.6rem; line-height: 1.5; }
+.sec-title .gt { display: inline-block; }
+.sec-desc { text-align: center; color: var(--muted); font-size: 0.86rem; line-height: 1.95; margin-bottom: 1.6rem; }
+.sec-desc b { color: var(--text); }
 
 /* ===== Stats ===== */
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; margin-bottom: 3.2rem; }
-.stat {
-  text-align: center; border: 1px solid var(--border); border-radius: 14px;
-  background: var(--panel); padding: 1.1rem 0.5rem;
-}
-.stat .num {
-  font-family: 'Outfit', monospace; font-size: clamp(1.3rem, 5vw, 1.8rem); font-weight: 800;
-  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
-}
-.stat .lbl { font-size: 0.68rem; color: var(--muted); letter-spacing: 0.08em; margin-top: 0.25rem; line-height: 1.5; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 3rem; }
+.stat { text-align: center; padding: 1.2rem 0.4rem; position: relative; }
+.stat + .stat::before { content: ''; position: absolute; left: 0; top: 25%; bottom: 25%; width: 1px; background: var(--border); }
+.stat .num { font-family: var(--latin); font-weight: 700; font-size: clamp(1.8rem, 6vw, 2.4rem); line-height: 1; height: 2.4rem; display: flex; align-items: flex-end; justify-content: center; }
+.stat .num.jp { font-family: var(--serif); font-weight: 800; font-size: clamp(1.25rem, 4.2vw, 1.6rem); }
+.stat .num small { font-family: var(--serif); font-weight: 700; font-size: 0.5em; margin: 0 0 0.25em 0.12em; }
+.stat .lbl { font-size: 0.68rem; color: var(--muted); margin-top: 0.45rem; line-height: 1.6; }
+
+/* ===== Services ===== */
+.services { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 3rem; }
+@media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
+.svc { border: 1px solid var(--border); border-radius: 8px; background: var(--panel); padding: 1.2rem 1.15rem; transition: all 0.25s ease; position: relative; }
+.svc:hover { border-color: var(--border-2); background: var(--panel-2); }
+.svc.main { grid-column: 1 / -1; border-color: var(--border-2); background: linear-gradient(160deg, rgba(212,175,106,0.09), rgba(15,26,46,0.5) 60%); }
+.svc.main::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--grad); border-radius: 8px 8px 0 0; }
+.svc .badge { display: inline-block; font-family: var(--caps); font-size: 0.58rem; letter-spacing: 0.22em; color: #1a1206; background: var(--grad); padding: 0.2rem 0.6rem; border-radius: 2px; margin-bottom: 0.7rem; }
+.svc .head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.6rem; }
+.svc .icon { flex: none; width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-2); }
+.svc .icon svg { width: 18px; height: 18px; stroke: var(--gold); }
+.svc h3 { font-family: var(--serif); font-size: 1rem; font-weight: 700; line-height: 1.4; }
+.svc .en { font-family: var(--caps); font-size: 0.56rem; letter-spacing: 0.2em; color: var(--gold-d); }
+.svc p { color: var(--muted); font-size: 0.8rem; line-height: 1.8; }
+.svc.main p { color: #c4c9d4; }
 
 /* ===== Info Panel ===== */
-.info-panel {
-  background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
-  padding: 1.5rem; margin-bottom: 2.2rem;
-}
-.info-row {
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 0.65rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.9rem;
-}
+.info-panel { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 0.6rem 1.4rem; margin-bottom: 2.2rem; }
+.info-row { display: flex; align-items: center; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid rgba(212,175,106,0.08); font-size: 0.9rem; }
 .info-row:last-child { border-bottom: none; }
-.info-label { font-family: 'JetBrains Mono', monospace; color: var(--muted); font-size: 0.68rem; letter-spacing: 0.16em; margin-bottom: 0.15rem; }
+.info-label { font-family: var(--caps); color: var(--gold-d); font-size: 0.64rem; letter-spacing: 0.18em; margin-bottom: 0.15rem; }
 .info-value { color: var(--text); line-height: 1.6; }
-.info-value a { color: var(--cyan); text-decoration: none; }
+.info-value a { color: var(--gold-l); text-decoration: none; }
 .info-value a:hover { text-decoration: underline; }
-.copy-btn {
-  background: none; border: 1px solid var(--border); color: var(--cyan);
-  font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; padding: 0.25rem 0.65rem;
-  border-radius: 5px; cursor: pointer; margin-left: 0.5rem; transition: all 0.15s; flex: none;
-}
-.copy-btn:hover { background: var(--cyan); color: var(--bg); }
-.copy-btn.copied { background: #34f5a4; border-color: #34f5a4; color: #04130b; }
+.copy-btn { background: none; border: 1px solid var(--border-2); color: var(--gold); font-family: var(--caps); font-size: 0.6rem; letter-spacing: 0.14em; padding: 0.3rem 0.7rem; border-radius: 2px; cursor: pointer; margin-left: 0.5rem; transition: all 0.15s; flex: none; }
+.copy-btn:hover { background: var(--gold); color: var(--bg); }
+.copy-btn.copied { background: var(--gold-l); border-color: var(--gold-l); color: #1a1206; }
 
-/* ===== Music CTA ===== */
-.music-cta {
-  position: relative; overflow: hidden;
-  background: linear-gradient(135deg, rgba(0,229,255,0.07), rgba(124,92,255,0.08) 50%, rgba(255,78,205,0.07));
-  border: 1px solid rgba(124,92,255,0.35); border-radius: 16px;
-  padding: 1.7rem 1.4rem; text-align: center; margin-bottom: 2rem;
-}
-.music-cta .tag { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--cyan); letter-spacing: 0.26em; margin-bottom: 0.55rem; }
-.music-cta h2 {
-  font-size: 1.45rem; font-weight: 900; margin-bottom: 0.35rem;
-  background: linear-gradient(90deg, #c8dcf0, var(--gold), #ff7a6e);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-}
-.music-cta p { color: var(--muted); font-size: 0.83rem; line-height: 1.8; margin-bottom: 1.1rem; }
-.music-cta .listen-btn {
-  display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.65rem 1.7rem;
-  border-radius: 999px; background: var(--gold); color: #1a1410; font-weight: 700;
-  text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 0.84rem; transition: all 0.2s;
-}
-.music-cta .listen-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(255,213,100,0.35); }
+/* ===== Final CTA ===== */
+.final-cta { text-align: center; border: 1px solid var(--border-2); border-radius: 10px; padding: 1.9rem 1.3rem; margin-bottom: 2rem; background: radial-gradient(ellipse at 50% 0%, rgba(212,175,106,0.16), transparent 65%), rgba(15,26,46,0.6); }
+.final-cta h2 { font-family: var(--serif); font-size: clamp(1.2rem, 4.4vw, 1.55rem); font-weight: 800; line-height: 1.6; margin-bottom: 0.5rem; }
+.final-cta h2 .gt { display: inline-block; }
+.final-cta p { color: #c4c9d4; font-size: 0.84rem; line-height: 1.9; margin-bottom: 1.2rem; }
+.final-cta a { display: inline-block; background: var(--grad); color: #1a1206; font-weight: 700; text-decoration: none; padding: 0.85rem 2rem; border-radius: 4px; letter-spacing: 0.06em; }
 
-footer {
-  text-align: center; color: var(--muted); font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem; margin-top: 2.4rem; letter-spacing: 0.12em; line-height: 2;
-}
+footer { text-align: center; color: var(--muted); font-size: 0.68rem; margin-top: 2.4rem; letter-spacing: 0.12em; line-height: 2; }
+footer img { height: 38px; width: auto; display: block; margin: 0 auto 0.6rem; opacity: 0.85; }
 
 /* Toast */
-.toast {
-  position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(100px);
-  background: var(--grad); color: #050810; padding: 0.7rem 1.6rem; border-radius: 999px;
-  font-family: 'JetBrains Mono', monospace; font-size: 0.84rem; font-weight: 700;
-  opacity: 0; transition: all 0.3s ease; z-index: 1000;
-}
+.toast { position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(100px); background: var(--grad); color: #1a1206; padding: 0.7rem 1.6rem; border-radius: 4px; font-size: 0.84rem; font-weight: 700; opacity: 0; transition: all 0.3s ease; z-index: 1000; white-space: nowrap; }
 .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
-/* Reveal animation */
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
+/* Reveal */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.8s ease, transform 0.8s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
-  .hero h1 .grad { animation: none; }
+  .hero h1 .gt { animation: none; }
 }
 </style>
 </head>
@@ -287,186 +201,180 @@ footer {
 <div class="bg-glow g2"></div>
 <div class="bg-grid"></div>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="cw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a67c37" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#d4af6a" stop-opacity="0.75"/>
+      <stop offset="0.8" stop-color="#f3dfa6"/>
+      <stop offset="1" stop-color="#a67c37" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="cwf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af6a" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#d4af6a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#d4af6a" stop-opacity="0.04"/>
+    </linearGradient>
+    <symbol id="card-waves" viewBox="0 0 440 240" preserveAspectRatio="none">
+      <path d="M0 230 C 120 240, 230 215, 310 150 S 410 30, 440 10 L 440 60 C 400 90, 360 150, 300 190 S 120 245, 0 240 Z" fill="url(#cwf)"/>
+      <path d="M0 230 C 120 240, 230 215, 310 150 S 410 30, 440 10" fill="none" stroke="url(#cw)" stroke-width="1.6"/>
+      <path d="M20 240 C 150 245, 260 225, 330 170 S 420 70, 440 50" fill="none" stroke="url(#cw)" stroke-width="0.8" opacity="0.7"/>
+      <path d="M0 215 C 110 228, 210 200, 290 135 S 400 10, 440 -10" fill="none" stroke="url(#cw)" stroke-width="0.6" opacity="0.45"/>
+    </symbol>
+  </defs>
+</svg>
+
 <div class="wrap">
 
   <header>
-    <span class="logo">I·S·M <b>LLC</b></span>
+    <a class="logo" href="index.html"><img src="assets/brand/ism_logo_nav.png" alt="ISM"><span>LLC</span></a>
     <span class="status"><span class="dot"></span>AI SYSTEMS ONLINE</span>
   </header>
 
   <!-- Hero -->
   <section class="hero">
-    <div class="kicker">AI-DRIVEN BUSINESS STUDIO</div>
-    <h1>AIで、事業を<br><span class="grad"><span class="w">つくる。</span><span class="w">動かす。</span><span class="w">伸ばす。</span></span></h1>
-    <p class="sub">
-      <b>音楽制作</b> × <b>システム開発</b> × <b>EC×AI物販</b> — AIを実戦投入し、<br>
-      企画から運用まで自動で回るビジネスを設計します。
-    </p>
+    <div class="kicker">AI CONSULTING &amp; AUTOMATION</div>
+    <h1><span class="w">その業務、</span><span class="w gt">AIで半分にしませんか。</span></h1>
+    <p class="sub"><span class="w">自社のEC物販を<b>5販路・24時間AIで自動運用</b>。</span><span class="w">その実践ノウハウで、</span><span class="w">御社の業務改善とAI導入を支援します。</span></p>
   </section>
 
   <!-- Flip Card -->
-  <div class="card-stage" id="card-stage" onclick="flipCard()" role="button" aria-label="Flip card">
+  <div class="card-stage" id="card-stage" onclick="flipCard()" role="button" aria-label="名刺を裏返す">
     <div class="card" id="card">
       <div class="face front">
+        <svg class="waves" aria-hidden="true"><use href="#card-waves"/></svg>
         <div class="row">
-          <div class="brand">I·S·M <span>LLC</span></div>
-          <div class="chip mono">EST. 2026 · YOKOHAMA</div>
+          <div class="brand"><img src="assets/brand/ism_logo_nav.png" alt="ISM"></div>
+          <div class="chip">EST. 2026 · YOKOHAMA</div>
         </div>
-        <div class="name-block">
+        <div>
+          <div class="role">代表社員　／　AI業務改善コンサルタント</div>
           <div class="name-jp">前田 顕</div>
-          <div class="name-en mono">AKIRA MAEDA</div>
-          <div class="role mono">REPRESENTATIVE / AI BUSINESS ARCHITECT</div>
+          <div class="name-en">AKIRA MAEDA</div>
         </div>
-        <div class="foot mono">
-          <div class="pillars">
-            <span>MUSIC</span><span>EA DEV</span><span>EC × AI</span><span>AI OPS</span>
-          </div>
-          <span>is-ma.pages.dev</span>
+        <div class="foot">
+          <span class="company">I・S・M合同会社</span>
+          <span>AI CONSULTING · EC × AI</span>
         </div>
       </div>
       <div class="face back">
+        <svg class="waves" aria-hidden="true"><use href="#card-waves"/></svg>
         <div class="row">
-          <div class="title mono">CONTACT</div>
-          <div class="chip mono" style="font-size:0.58rem; border-color: rgba(124,92,255,0.4); color: var(--violet);">I·S·M LLC</div>
+          <div class="title">CONTACT</div>
+          <img class="mini" src="assets/brand/ism_logo_nav.png" alt="ISM">
         </div>
-        <div class="lines mono">
+        <div class="lines">
           <div class="line"><span class="k">MAIL</span><span class="v">a.maeda@y-ism.llc</span></div>
-          <div class="line"><span class="k">WEB</span><span class="v">https://is-ma.pages.dev</span></div>
+          <div class="line"><span class="k">WEB</span><span class="v">is-ma.pages.dev</span></div>
           <div class="line"><span class="k">ADDR</span><span class="v">〒220-0004 神奈川県横浜市西区北幸2-10-28</span></div>
-          <div class="line"><span class="k">FIELD</span><span class="v">AI Music / EA Development / EC Automation / AI Consulting</span></div>
+          <div class="line"><span class="k">FIELD</span><span class="v">AI業務改善コンサル / 業務自動化 / EC×AI物販</span></div>
         </div>
-        <div class="foot mono">POWERED BY AI · BUILT BY HUMAN</div>
+        <div class="foot">I・S・M LLC</div>
       </div>
     </div>
   </div>
-  <p class="flip-hint">タップで <span class="key">FLIP</span> / Click to flip</p>
+  <p class="flip-hint">タップで <span class="key">Flip</span> 裏面へ</p>
 
-  <!-- Action Buttons -->
+  <!-- Actions -->
+  <a class="consult" href="index.html#contact" onclick="track('consult_click')">
+    <b>無料でAI業務診断を受ける</b>
+    <small>ご相談・お見積りは無料 ／ 2営業日以内にご返信</small>
+  </a>
   <div class="actions">
-    <a class="btn primary" href="mailto:a.maeda@y-ism.llc" onclick="track('email_click')">
+    <a class="btn" href="mailto:a.maeda@y-ism.llc" onclick="track('email_click')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
-      Email
+      メール
     </a>
-    <a class="btn" href="https://is-ma.pages.dev" target="_blank" onclick="track('website_click')">
+    <a class="btn" href="index.html" onclick="track('website_click')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg>
-      Website
+      会社HP
     </a>
     <a class="btn" href="vcard.vcf" download="Akira_Maeda_ISM.vcf" onclick="track('vcard_download')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
-      Save Contact
+      連絡先を保存
     </a>
     <button class="btn" onclick="shareCard()">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
-      Share
+      共有
     </button>
   </div>
 
   <!-- Stats -->
   <div class="stats reveal">
-    <div class="stat"><div class="num">50+</div><div class="lbl">AI楽曲リリース / 月<br>自社レーベル運営</div></div>
-    <div class="stat"><div class="num">24/7</div><div class="lbl">EC自動化システム<br>無人稼働</div></div>
-    <div class="stat"><div class="num">×10</div><div class="lbl">AI活用による<br>制作スピード</div></div>
+    <div class="stat"><div class="num gt">5<small>販路</small></div><div class="lbl">EC物販を<br>AIで同時運用</div></div>
+    <div class="stat"><div class="num gt">24<small>時間</small></div><div class="lbl">出品・価格改定が<br>無人で稼働</div></div>
+    <div class="stat"><div class="num gt jp">最短<small>数日</small></div><div class="lbl">小さな業務から<br>スピード導入</div></div>
   </div>
 
   <!-- Services -->
   <section>
-    <div class="sec-label reveal">BUSINESS</div>
-    <h2 class="sec-title reveal">AIを使った<span class="grad">事業展開</span></h2>
-    <p class="sec-desc reveal">すべて自社で実運用しているAIパイプライン。<br>その実戦ノウハウを、そのまま御社の武器として提供します。</p>
-
+    <div class="sec-label reveal">SERVICES</div>
+    <h2 class="sec-title reveal">ご提供<span class="gt">サービス</span></h2>
+    <p class="sec-desc reveal"><span class="w">AIで実際に事業を回している会社だから、</span><span class="w"><b>現場で使える仕組み</b>をご提供できます。</span></p>
     <div class="services">
-      <div class="svc reveal" style="--accent: linear-gradient(90deg, #c8dcf0, #ffd564);">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd564" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
-        <h3>AI音楽制作</h3>
-        <div class="en">MUSIC PRODUCTION</div>
-        <p>自社AIレーベルで月50曲以上を世界配信。楽曲制作からMV・YouTube運用・グローバル配信まで、音楽事業をフルスタックで内製化。</p>
+      <div class="svc main reveal">
+        <span class="badge">MAIN SERVICE</span>
+        <div class="head">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+          <div><h3>AI業務改善・導入コンサルティング</h3><div class="en">AI CONSULTING</div></div>
+        </div>
+        <p>業務の洗い出しから、AI・自動化で減らせる作業の診断、導入、社内への定着まで伴走します。効果の大きい業務1つから、小さく始められます。</p>
       </div>
-      <div class="svc reveal" style="--accent: linear-gradient(90deg, var(--cyan), #34f5a4);">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
-        <h3>システム開発</h3>
-        <div class="en">EA / SYSTEM DEVELOPMENT</div>
-        <p>FX自動売買EA(エキスパートアドバイザー)の開発・検証。10年超のヒストリカルデータでのバックテストに基づくロジック設計と運用自動化。</p>
+      <div class="svc reveal">
+        <div class="head">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+          <div><h3>業務自動化・ツール開発</h3><div class="en">AUTOMATION</div></div>
+        </div>
+        <p>転記・集計・レポート・監視などの定型作業をツール化し、人が触らずに回る仕組みをつくります。</p>
       </div>
-      <div class="svc reveal" style="--accent: linear-gradient(90deg, var(--violet), var(--magenta));">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#7c5cff" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
-        <h3>EC × AI物販</h3>
-        <div class="en">E-COMMERCE AUTOMATION</div>
-        <p>AIリサーチ×自動出品×価格最適化を24時間無人運用。仕入れ判断から販売サイクルまで、物販オペレーションをAIエージェント化。</p>
+      <div class="svc reveal">
+        <div class="head">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+          <div><h3>EC×AI物販・EC自動化</h3><div class="en">E-COMMERCE</div></div>
+        </div>
+        <p>主力事業。メルカリ・ヤフオクなど5販路の出品・価格改定・再出品をAIで自動運用。その仕組みをご提供します。</p>
       </div>
-      <div class="svc reveal" style="--accent: linear-gradient(90deg, #34f5a4, var(--cyan));">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#34f5a4" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
-        <h3>業務改善・効率化支援</h3>
-        <div class="en">AI OPERATIONS</div>
-        <p>AIエージェント・自動化ワークフローの設計導入で、定型業務をゼロタッチ化。「人がやらなくていい仕事」をAIに移管します。</p>
+      <div class="svc reveal">
+        <div class="head">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+          <div><h3>生成AIの活用研修</h3><div class="en">AI ENABLEMENT</div></div>
+        </div>
+        <p>ChatGPTなどを業務で“使える道具”にするための使い方・指示文の型・社内ルールづくりを支援します。</p>
       </div>
-      <div class="svc reveal" style="--accent: linear-gradient(90deg, var(--cyan), var(--violet));">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-        <h3>HP・WEB制作</h3>
-        <div class="en">WEB PRODUCTION</div>
-        <p>AI活用で企画からデザイン・実装・公開まで最短数日。コーポレートサイト・LP・デジタル名刺まで高速かつ低コストで構築。</p>
+      <div class="svc reveal">
+        <div class="head">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <div><h3>WEB制作・AIマーケティング</h3><div class="en">WEB &amp; MARKETING</div></div>
+        </div>
+        <p>問い合わせにつながるHP・LPの制作から、データ分析・コンテンツ量産までAIで高速に支援します。</p>
       </div>
-      <div class="svc reveal" style="--accent: linear-gradient(90deg, var(--magenta), var(--gold));">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4ecd" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg></div>
-        <h3>マーケティング</h3>
-        <div class="en">AI MARKETING</div>
-        <p>SNS・YouTube・検索流入のデータ分析からコンテンツ量産までAIで一気通貫。実際にチャンネルを育てている運用ノウハウで支援。</p>
-      </div>
-    </div>
-    <div class="more-note reveal">
-      ほか、<b>AIでできることなら、なんでも。</b><br>
-      「これはAI化できる？」という段階からお気軽にご相談ください。
     </div>
   </section>
 
   <!-- Contact Info Panel -->
   <div class="info-panel reveal">
+    <div class="info-row"><div><div class="info-label">COMPANY</div><div class="info-value">I・S・M合同会社</div></div></div>
+    <div class="info-row"><div><div class="info-label">REPRESENTATIVE</div><div class="info-value">代表社員　前田 顕 / Akira Maeda</div></div></div>
     <div class="info-row">
-      <div>
-        <div class="info-label">COMPANY</div>
-        <div class="info-value">I・S・M合同会社</div>
-      </div>
-    </div>
-    <div class="info-row">
-      <div>
-        <div class="info-label">REPRESENTATIVE</div>
-        <div class="info-value">前田 顕 / Akira Maeda</div>
-      </div>
-    </div>
-    <div class="info-row">
-      <div style="flex: 1;">
-        <div class="info-label">EMAIL</div>
-        <div class="info-value"><a href="mailto:a.maeda@y-ism.llc">a.maeda@y-ism.llc</a></div>
-      </div>
+      <div style="flex: 1;"><div class="info-label">EMAIL</div><div class="info-value"><a href="mailto:a.maeda@y-ism.llc">a.maeda@y-ism.llc</a></div></div>
       <button class="copy-btn" onclick="copy('a.maeda@y-ism.llc', this)">COPY</button>
     </div>
     <div class="info-row">
-      <div style="flex: 1;">
-        <div class="info-label">WEBSITE</div>
-        <div class="info-value"><a href="https://is-ma.pages.dev" target="_blank">is-ma.pages.dev</a></div>
-      </div>
+      <div style="flex: 1;"><div class="info-label">WEBSITE</div><div class="info-value"><a href="index.html">is-ma.pages.dev</a></div></div>
       <button class="copy-btn" onclick="copy('https://is-ma.pages.dev', this)">COPY</button>
     </div>
-    <div class="info-row">
-      <div>
-        <div class="info-label">ADDRESS</div>
-        <div class="info-value">〒220-0004<br>神奈川県横浜市西区北幸2-10-28</div>
-      </div>
-    </div>
+    <div class="info-row"><div><div class="info-label">ADDRESS</div><div class="info-value">〒220-0004<br>神奈川県横浜市西区北幸2-10-28</div></div></div>
   </div>
 
-  <!-- is-Ma Music Project CTA -->
-  <div class="music-cta reveal">
-    <div class="tag">// FLAGSHIP PROJECT</div>
-    <h2>is-Ma — Cinematic AI Vocal</h2>
-    <p>Icea × Sylas / 二つの流星が、地球で出会う<br>Now streaming on Spotify · Apple Music · YouTube Music</p>
-    <a class="listen-btn" href="https://is-ma.pages.dev" target="_blank" onclick="track('music_listen_cta')">
-      ▶ LISTEN NOW
-    </a>
+  <!-- Final CTA -->
+  <div class="final-cta reveal">
+    <h2><span class="w">「これってAI化できる？」</span><span class="w gt">その一言から、どうぞ。</span></h2>
+    <p>今の業務をお聞きして、減らせる作業と進め方をご提案します。<br>ご相談・お見積りは無料です。</p>
+    <a href="index.html#contact" onclick="track('consult_click_bottom')">無料相談フォームへ →</a>
   </div>
 
   <footer>
-    © 2026 I·S·M LLC. All rights reserved.<br>
-    <span style="opacity: 0.45;">[ AI-DRIVEN BUSINESS CARD v2 ]</span>
+    <img src="assets/brand/ism_logo_nav.png" alt="ISM">
+    © 2026 I・S・M LLC. All rights reserved.
   </footer>
 </div>
 
@@ -482,12 +390,9 @@ function copy(text, btn) {
   navigator.clipboard.writeText(text).then(() => {
     btn.textContent = 'COPIED';
     btn.classList.add('copied');
-    showToast(text + ' をコピー');
+    showToast(text + ' をコピーしました');
     track('copy_' + (text.includes('@') ? 'email' : 'url'));
-    setTimeout(() => {
-      btn.textContent = 'COPY';
-      btn.classList.remove('copied');
-    }, 1800);
+    setTimeout(() => { btn.textContent = 'COPY'; btn.classList.remove('copied'); }, 1800);
   });
 }
 
@@ -501,16 +406,9 @@ function showToast(msg) {
 function shareCard() {
   const url = window.location.href;
   if (navigator.share) {
-    navigator.share({
-      title: 'I·S·M LLC — 前田 顕',
-      text: '前田 顕 / I・S・M合同会社 — AI-Driven Business Studio',
-      url: url
-    }).then(() => track('share_native'));
+    navigator.share({ title: '前田 顕｜I・S・M合同会社', text: '前田 顕 / I・S・M合同会社 — AI業務改善・AI導入コンサルティング', url: url }).then(() => track('share_native'));
   } else {
-    navigator.clipboard.writeText(url).then(() => {
-      showToast('URLをコピー: ' + url);
-      track('share_copy_url');
-    });
+    navigator.clipboard.writeText(url).then(() => { showToast('URLをコピーしました'); track('share_copy_url'); });
   }
 }
 
@@ -532,13 +430,12 @@ function track(event) {
 document.addEventListener('DOMContentLoaded', () => {
   track('page_view');
 
-  // Scroll reveal
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  // Particle network background
+  // Gold sparkle background
   const canvas = document.getElementById('bg-canvas');
   const ctx = canvas.getContext('2d');
   let W, H, pts = [];
@@ -546,16 +443,17 @@ document.addEventListener('DOMContentLoaded', () => {
   function resize() {
     W = canvas.width = window.innerWidth;
     H = canvas.height = window.innerHeight;
-    const n = Math.min(70, Math.floor(W * H / 22000));
+    const n = Math.min(50, Math.floor(W * H / 26000));
     pts = Array.from({ length: n }, () => ({
       x: Math.random() * W, y: Math.random() * H,
-      vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35
+      vx: (Math.random() - 0.5) * 0.22, vy: (Math.random() - 0.5) * 0.22,
+      r: Math.random() * 1.2 + 0.4, t: Math.random() * Math.PI * 2
     }));
   }
   function step() {
     ctx.clearRect(0, 0, W, H);
     for (const p of pts) {
-      p.x += p.vx; p.y += p.vy;
+      p.x += p.vx; p.y += p.vy; p.t += 0.02;
       if (p.x < 0 || p.x > W) p.vx *= -1;
       if (p.y < 0 || p.y > H) p.vy *= -1;
     }
@@ -563,16 +461,16 @@ document.addEventListener('DOMContentLoaded', () => {
       for (let j = i + 1; j < pts.length; j++) {
         const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y;
         const d2 = dx * dx + dy * dy;
-        if (d2 < 16000) {
-          ctx.strokeStyle = 'rgba(0,229,255,' + (0.10 * (1 - d2 / 16000)).toFixed(3) + ')';
+        if (d2 < 15000) {
+          ctx.strokeStyle = 'rgba(212,175,106,' + (0.07 * (1 - d2 / 15000)).toFixed(3) + ')';
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke();
         }
       }
     }
     for (const p of pts) {
-      ctx.fillStyle = 'rgba(124,92,255,0.5)';
-      ctx.beginPath(); ctx.arc(p.x, p.y, 1.3, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = 'rgba(243,223,166,' + (0.35 + 0.35 * Math.sin(p.t)).toFixed(3) + ')';
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
     }
     if (!reduced) requestAnimationFrame(step);
   }
@@ -581,12 +479,9 @@ document.addEventListener('DOMContentLoaded', () => {
   step();
 });
 
-// キーボード操作 (F / Space で flip)
+// キーボード操作 (F / Space で裏返す)
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'f' || e.key === 'F' || e.key === ' ') {
-    e.preventDefault();
-    flipCard();
-  }
+  if (e.key === 'f' || e.key === 'F' || e.key === ' ') { e.preventDefault(); flipCard(); }
 });
 </script>
 

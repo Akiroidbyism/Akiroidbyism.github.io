@@ -5,28 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI音楽制作｜I・S・M合同会社 — is-Ma と運営YouTubeチャンネル</title>
   <meta name="description" content="I・S・M合同会社のAI音楽制作事業。自社AIレーベル is-Ma (Cinematic AI Vocal) と、KOMOREBI・Focus Sessions・RekishiBeats の運営YouTubeチャンネル詳細。月50曲以上を世界配信。">
-  <meta property="og:title" content="AI音楽制作 — I・S・M LLC / DIVISION 01 MUSIC">
+  <meta property="og:title" content="AI音楽制作 — I・S・M LLC / CASE 03 MUSIC">
   <meta property="og:description" content="自社AIレーベル is-Ma と運営YouTube4チャンネル。月50曲以上を世界配信するAI音楽制作事業。">
   <meta property="og:image" content="https://is-ma.pages.dev/assets/isma/Icea_Sylas_duo.jpg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://is-ma.pages.dev/ai-music">
   <link rel="canonical" href="https://is-ma.pages.dev/ai-music">
-  <link rel="icon" type="image/jpeg" href="assets/services/ism_emblem.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#0a1120">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 :root {
-  --bg: #04050a;
-  --bg2: #0a0e1c;
-  --cyan: #00e5ff;
-  --violet: #7c5cff;
-  --magenta: #ff4ecd;
-  --gold: #ffd564;
-  --text: #f2f6ff;
-  --muted: #8b96ad;
-  --panel: rgba(255,255,255,0.035);
-  --border: rgba(255,255,255,0.09);
-  --grad: linear-gradient(100deg, var(--cyan), var(--violet) 55%, var(--magenta));
+  --bg: #0a1120;
+  --bg2: #0f1a2e;
+  --cyan: #d4af6a;
+  --violet: #a67c37;
+  --magenta: #f3dfa6;
+  --gold: #f3dfa6;
+  --text: #f4f0e6;
+  --muted: #9aa4b8;
+  --panel: rgba(255,255,255,0.028);
+  --border: rgba(212,175,106,0.16);
+  --grad: linear-gradient(100deg, #a67c37 0%, #f3dfa6 42%, #d4af6a 62%, #a67c37 100%);
 }
 html { scroll-behavior: smooth; }
 body {
@@ -42,8 +44,8 @@ body {
 .bg-grid {
   position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.5;
   background-image:
-    linear-gradient(rgba(124,92,255,0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,229,255,0.05) 1px, transparent 1px);
+    linear-gradient(rgba(166,124,55,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212,175,106,0.05) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
   -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 30%, transparent 80%);
@@ -54,7 +56,7 @@ body {
 nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  background: rgba(4,5,10,0.72); border-bottom: 1px solid rgba(255,255,255,0.06);
+  background: rgba(10,17,32,0.72); border-bottom: 1px solid rgba(255,255,255,0.06);
 }
 .nav-inner {
   max-width: 1080px; margin: 0 auto; padding: 0.85rem 1.4rem;
@@ -62,30 +64,30 @@ nav {
 }
 .nav-logo {
   display: flex; align-items: center; gap: 0.6rem;
-  font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 0.95rem;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-weight: 700; font-size: 0.95rem;
   color: var(--text); text-decoration: none; letter-spacing: 0.1em;
 }
 .nav-logo img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; }
 .nav-logo b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .nav-links { display: flex; gap: 1.4rem; align-items: center; }
 .nav-links a {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.12em;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.74rem; letter-spacing: 0.12em;
   color: var(--muted); text-decoration: none; transition: color 0.2s;
 }
 .nav-links a:hover { color: var(--cyan); }
-.nav-links a.cta { color: #050810; background: var(--grad); padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; }
-.nav-links a.cta:hover { color: #050810; opacity: 0.9; }
+.nav-links a.cta { color: #1a1206; background: var(--grad); padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; }
+.nav-links a.cta:hover { color: #1a1206; opacity: 0.9; }
 
 /* Hero */
 .page-hero { padding: 8rem 0 2.5rem; text-align: center; }
-.page-hero .kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.32em; color: var(--cyan); margin-bottom: 1rem; }
+.page-hero .kicker { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.74rem; letter-spacing: 0.32em; color: var(--cyan); margin-bottom: 1rem; }
 .page-hero h1 { font-size: clamp(2rem, 6.5vw, 3.2rem); font-weight: 900; margin-bottom: 1rem; }
 .page-hero h1 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .page-hero .sub { color: var(--muted); font-size: 0.92rem; line-height: 2; }
 .page-hero .sub b { color: var(--text); }
 
 section { padding: 3.2rem 0; position: relative; }
-.sec-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.32em; color: var(--cyan); text-align: center; margin-bottom: 0.7rem; }
+.sec-label { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.7rem; letter-spacing: 0.32em; color: var(--cyan); text-align: center; margin-bottom: 0.7rem; }
 .sec-title { text-align: center; font-size: clamp(1.4rem, 4.5vw, 1.9rem); font-weight: 900; margin-bottom: 0.7rem; }
 .sec-title .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .sec-desc { text-align: center; color: var(--muted); font-size: 0.88rem; line-height: 2; margin-bottom: 2.2rem; max-width: 640px; margin-left: auto; margin-right: auto; }
@@ -93,40 +95,40 @@ section { padding: 3.2rem 0; position: relative; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
   padding: 0.8rem 1.7rem; border-radius: 999px; border: 1px solid var(--border);
-  background: var(--panel); color: var(--text); font-family: 'JetBrains Mono', monospace;
+  background: var(--panel); color: var(--text); font-family: 'Cinzel', 'Noto Sans JP', serif;
   font-size: 0.85rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: all 0.22s ease;
 }
-.btn:hover { border-color: rgba(0,229,255,0.6); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(0,229,255,0.14); }
-.btn.primary { background: var(--grad); border: none; color: #050810; }
-.btn.primary:hover { box-shadow: 0 10px 32px rgba(124,92,255,0.4); }
+.btn:hover { border-color: rgba(212,175,106,0.6); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(212,175,106,0.14); }
+.btn.primary { background: var(--grad); border: none; color: #1a1206; }
+.btn.primary:hover { box-shadow: 0 10px 32px rgba(166,124,55,0.4); }
 
 /* Flagship */
 .flagship {
   position: relative; border-radius: 24px; overflow: hidden;
-  border: 1px solid rgba(124,92,255,0.35); min-height: 420px;
+  border: 1px solid rgba(166,124,55,0.35); min-height: 420px;
   display: flex; align-items: flex-end;
 }
 .flagship .bg-img { position: absolute; inset: 0; }
 .flagship .bg-img img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
 .flagship .bg-img::after {
   content: ''; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(4,5,10,0.1) 0%, rgba(4,5,10,0.55) 55%, rgba(4,5,10,0.92) 100%);
+  background: linear-gradient(180deg, rgba(10,17,32,0.1) 0%, rgba(10,17,32,0.55) 55%, rgba(10,17,32,0.92) 100%);
 }
 .flagship .inner { position: relative; padding: 2.2rem; width: 100%; }
-.flagship .tag { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--cyan); letter-spacing: 0.28em; margin-bottom: 0.6rem; }
+.flagship .tag { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.68rem; color: var(--cyan); letter-spacing: 0.28em; margin-bottom: 0.6rem; }
 .flagship h3 {
   font-size: clamp(1.6rem, 5vw, 2.3rem); font-weight: 900; margin-bottom: 0.5rem;
-  background: linear-gradient(90deg, #c8dcf0, var(--gold), #ff7a6e);
+  background: linear-gradient(90deg, #f3dfa6, var(--gold), #d4af6a);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.flagship p { color: #c3cde0; font-size: 0.88rem; line-height: 1.95; margin-bottom: 1.3rem; max-width: 560px; }
+.flagship p { color: #c4c9d4; font-size: 0.88rem; line-height: 1.95; margin-bottom: 1.3rem; max-width: 560px; }
 .flagship .row { display: flex; gap: 0.8rem; flex-wrap: wrap; }
 .flagship .listen {
   display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.7rem; border-radius: 999px;
   background: var(--gold); color: #1a1410; font-weight: 700; text-decoration: none;
-  font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; transition: all 0.2s;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.85rem; transition: all 0.2s;
 }
-.flagship .listen:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(255,213,100,0.35); }
+.flagship .listen:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(212,175,106,0.35); }
 
 /* Channels */
 .channels { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; }
@@ -137,7 +139,7 @@ section { padding: 3.2rem 0; position: relative; }
   padding: 1.4rem 1.3rem; overflow: hidden; transition: all 0.25s ease;
 }
 .ch::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent, var(--grad)); opacity: 0.85; }
-.ch:hover { transform: translateY(-4px); border-color: rgba(120,160,255,0.4); box-shadow: 0 16px 44px rgba(0,0,0,0.5); }
+.ch:hover { transform: translateY(-4px); border-color: rgba(212,175,106,0.4); box-shadow: 0 16px 44px rgba(0,0,0,0.5); }
 .ch .head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.7rem; }
 .ch .yt {
   flex: none; width: 38px; height: 38px; border-radius: 10px;
@@ -146,22 +148,22 @@ section { padding: 3.2rem 0; position: relative; }
 }
 .ch .yt svg { width: 20px; height: 20px; fill: #ff5050; }
 .ch h4 { font-size: 1rem; font-weight: 700; line-height: 1.4; }
-.ch .handle { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; letter-spacing: 0.1em; color: var(--muted); }
+.ch .handle { font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.64rem; letter-spacing: 0.1em; color: var(--muted); }
 .ch p { color: var(--muted); font-size: 0.8rem; line-height: 1.85; margin-bottom: 0.7rem; }
 .ch .tags { display: flex; gap: 0.4rem; flex-wrap: wrap; }
 .ch .tags span {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.08em; color: #b9c6e2;
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.6rem; letter-spacing: 0.08em; color: #d8cfb8;
   background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 5px; padding: 0.2rem 0.5rem;
 }
 .ch .visit {
   position: absolute; top: 1.2rem; right: 1.2rem;
-  font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; letter-spacing: 0.12em; color: var(--cyan);
+  font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.64rem; letter-spacing: 0.12em; color: var(--cyan);
 }
 
 /* CTA strip */
 .cta-strip {
-  text-align: center; border: 1px solid rgba(124,92,255,0.35); border-radius: 20px;
-  background: linear-gradient(135deg, rgba(0,229,255,0.07), rgba(124,92,255,0.08) 50%, rgba(255,78,205,0.07));
+  text-align: center; border: 1px solid rgba(166,124,55,0.35); border-radius: 20px;
+  background: linear-gradient(135deg, rgba(212,175,106,0.07), rgba(166,124,55,0.08) 50%, rgba(243,223,166,0.07));
   padding: 2.2rem 1.5rem;
 }
 .cta-strip h3 { font-size: 1.3rem; font-weight: 900; margin-bottom: 0.5rem; }
@@ -169,7 +171,7 @@ section { padding: 3.2rem 0; position: relative; }
 
 footer {
   border-top: 1px solid rgba(255,255,255,0.06); padding: 2.4rem 1.4rem; text-align: center;
-  color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; line-height: 2.2;
+  color: var(--muted); font-family: 'Cinzel', 'Noto Sans JP', serif; font-size: 0.7rem; letter-spacing: 0.12em; line-height: 2.2;
   position: relative; z-index: 1;
 }
 footer a { color: var(--muted); text-decoration: none; margin: 0 0.6rem; }
@@ -178,6 +180,14 @@ footer a:hover { color: var(--cyan); }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* ===== Brand 2026-12 (navy x gold) ===== */
+h1, h2, h3, h4, .sec-title { font-family: 'Shippori Mincho', 'Noto Serif JP', serif !important; letter-spacing: 0.04em; }
+.nav-logo img { height: 32px !important; width: auto !important; border-radius: 0 !important; }
+.nav-logo span { font-family: 'Cinzel', serif; font-size: 0.74rem; letter-spacing: 0.22em; color: var(--cyan); padding-top: 0.45rem; }
+.btn, .nav-links a.cta, .cta, .submit { border-radius: 4px !important; }
+.btn.primary, .nav-links a.cta { color: #1a1206 !important; }
+[class*="img"] img, .bg-img img { filter: saturate(0.75) sepia(0.18); }
 </style>
 </head>
 <body>
@@ -188,7 +198,7 @@ footer a:hover { color: var(--cyan); }
 
 <nav>
   <div class="nav-inner">
-    <a class="nav-logo" href="index.html"><img src="assets/services/ism_emblem.jpg" alt="I·S·M emblem">I·S·M <b>LLC</b></a>
+    <a class="nav-logo" href="index.html"><img src="assets/brand/ism_logo_nav.png" alt="ISM"><span>LLC</span></a>
     <div class="nav-links">
       <a href="index.html">← HOME</a>
       <a class="cta" href="index.html#contact">CONTACT</a>
@@ -200,7 +210,7 @@ footer a:hover { color: var(--cyan); }
 
   <!-- Page Hero -->
   <header class="page-hero">
-    <div class="kicker">DIVISION 01 — MUSIC</div>
+    <div class="kicker">CASE 03 — MUSIC</div>
     <h1>AI<span class="grad">音楽制作</span></h1>
     <p class="sub">
       自社AIレーベルを運営し、<b>月50曲以上</b>をSpotify・Apple Music・YouTube Musicへ世界配信。<br>
@@ -235,7 +245,7 @@ footer a:hover { color: var(--cyan); }
     <h2 class="sec-title reveal">運営<span class="grad">チャンネル</span></h2>
     <p class="sec-desc reveal">企画・楽曲・映像・運用まですべてAIパイプラインで内製する4チャンネル。<br>カードをクリックすると各チャンネルが開きます。</p>
     <div class="channels">
-      <a class="ch reveal" href="https://youtube.com/channel/UCcV1wkBM4Cmc6VFByVC63Pw" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, #c8dcf0, #ff7a6e);">
+      <a class="ch reveal" href="https://youtube.com/channel/UCcV1wkBM4Cmc6VFByVC63Pw" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
           <div class="yt"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg></div>
@@ -247,7 +257,7 @@ footer a:hover { color: var(--cyan); }
         <p>Icea × Sylas のMV・Shorts・新曲を発信する公式チャンネル。二つの流星の物語をシネマティックAIボーカルで描きます。</p>
         <div class="tags"><span>MV</span><span>Shorts</span><span>J-POP</span></div>
       </a>
-      <a class="ch reveal" href="https://www.youtube.com/@KOMOREBI-ism" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, #ffd564, #34f5a4);">
+      <a class="ch reveal" href="https://www.youtube.com/@KOMOREBI-ism" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
           <div class="yt"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg></div>
@@ -259,7 +269,7 @@ footer a:hover { color: var(--cyan); }
         <p>和楽器×ローファイの作業用・睡眠用BGMと、日本の歴史を音楽で旅する海外向けチャンネル。純和風の世界観で展開中。</p>
         <div class="tags"><span>和風BGM</span><span>睡眠用</span><span>作業用</span><span>歴史</span></div>
       </a>
-      <a class="ch reveal" href="https://www.youtube.com/@FocusSessions-ism" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, var(--cyan), var(--violet));">
+      <a class="ch reveal" href="https://www.youtube.com/@FocusSessions-ism" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
           <div class="yt"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg></div>
@@ -271,7 +281,7 @@ footer a:hover { color: var(--cyan); }
         <p>90分集中サイクルに最適化した作業用・勉強用BGMチャンネル。深い集中をつくるサウンドデザインを追求しています。</p>
         <div class="tags"><span>集中BGM</span><span>勉強用</span><span>ポモドーロ</span></div>
       </a>
-      <a class="ch reveal" href="https://www.youtube.com/@RekishiBeats" target="_blank" rel="noopener" style="--accent: linear-gradient(90deg, var(--magenta), var(--gold));">
+      <a class="ch reveal" href="https://www.youtube.com/@RekishiBeats" target="_blank" rel="noopener" style="--accent: var(--grad);">
         <span class="visit">VISIT →</span>
         <div class="head">
           <div class="yt"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg></div>
@@ -335,14 +345,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y;
         const d2 = dx * dx + dy * dy;
         if (d2 < 16000) {
-          ctx.strokeStyle = 'rgba(0,229,255,' + (0.10 * (1 - d2 / 16000)).toFixed(3) + ')';
+          ctx.strokeStyle = 'rgba(212,175,106,' + (0.10 * (1 - d2 / 16000)).toFixed(3) + ')';
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke();
         }
       }
     }
     for (const p of pts) {
-      ctx.fillStyle = 'rgba(124,92,255,0.5)';
+      ctx.fillStyle = 'rgba(166,124,55,0.5)';
       ctx.beginPath(); ctx.arc(p.x, p.y, 1.3, 0, Math.PI * 2); ctx.fill();
     }
     if (!reduced) requestAnimationFrame(step);
