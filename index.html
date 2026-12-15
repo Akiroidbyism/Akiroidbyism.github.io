@@ -237,6 +237,34 @@ section { padding: 5rem 0; position: relative; }
 .feature .examples .ex-h { font-family: var(--caps); font-size: 0.66rem; letter-spacing: 0.26em; color: var(--gold); margin-bottom: 0.2rem; }
 .feature .cta-row { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 1.5rem; }
 
+/* ===== EC AI use cases ===== */
+.uc-growth { border: 1px solid var(--border-2); border-radius: 10px; padding: 1.6rem 1.4rem 1.3rem; margin-bottom: 1.4rem; background: radial-gradient(ellipse at 50% 0%, rgba(212,175,106,0.12), transparent 70%), rgba(15,26,46,0.55); text-align: center; }
+.uc-growth .lbl { font-family: var(--caps); font-size: 0.66rem; letter-spacing: 0.3em; color: var(--gold); margin-bottom: 0.9rem; }
+.uc-growth .figs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin-bottom: 1rem; }
+@media (max-width: 600px) { .uc-growth .figs { grid-template-columns: 1fr; } }
+.uc-growth .fig .k { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.3rem; }
+.uc-growth .fig .v { font-family: var(--latin); font-weight: 700; font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.1; }
+.uc-growth .fig .v small { font-family: var(--serif); font-size: 0.5em; margin-left: 0.1em; }
+.uc-growth p { color: #c4c9d4; font-size: 0.86rem; line-height: 1.95; }
+.uc-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; }
+@media (max-width: 760px) { .uc-list { grid-template-columns: 1fr; } }
+.uc { border: 1px solid var(--border); border-radius: 8px; background: var(--panel); padding: 1.4rem 1.3rem; display: flex; flex-direction: column; }
+.uc:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.uc .no { font-family: var(--caps); font-size: 0.64rem; letter-spacing: 0.26em; color: var(--gold); margin-bottom: 0.4rem; }
+.uc h3 { font-family: var(--serif); font-size: 1.08rem; font-weight: 800; line-height: 1.5; margin-bottom: 0.9rem; }
+.uc dl { display: grid; gap: 0.55rem; flex: 1; }
+.uc dt { font-size: 0.7rem; font-weight: 700; color: var(--gold-d); letter-spacing: 0.08em; }
+.uc dd { font-size: 0.84rem; line-height: 1.8; color: #c4c9d4; margin-top: -0.35rem; }
+.uc .res { margin-top: 0.9rem; border-top: 1px solid var(--border); padding-top: 0.8rem; }
+.uc .res dt { color: var(--gold); }
+.uc .res dd { color: var(--gold-l); font-weight: 700; }
+.line-inq { margin-top: 1.6rem; display: grid; grid-template-columns: 1fr auto; gap: 1.4rem; align-items: center; border: 1px solid var(--border-2); border-radius: 10px; padding: 1.7rem 1.6rem; background: linear-gradient(160deg, rgba(212,175,106,0.09), rgba(15,26,46,0.6) 60%); }
+@media (max-width: 700px) { .line-inq { grid-template-columns: 1fr; text-align: center; } }
+.line-inq h3 { font-family: var(--serif); font-size: clamp(1.15rem, 3.6vw, 1.4rem); font-weight: 800; line-height: 1.55; margin-bottom: 0.5rem; }
+.line-inq p { color: #c4c9d4; font-size: 0.86rem; line-height: 1.95; }
+.line-inq a { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: var(--grad); color: #1a1206; font-weight: 700; text-decoration: none; padding: 1rem 1.6rem; border-radius: 4px; white-space: nowrap; letter-spacing: 0.04em; transition: all 0.2s; }
+.line-inq a:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(212,175,106,0.3); }
+
 /* ===== Services ===== */
 .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; margin-top: 1rem; }
 @media (max-width: 860px) { .services { grid-template-columns: repeat(2, 1fr); } }
@@ -567,6 +595,62 @@ footer a:hover { color: var(--gold-l); }
         <img src="assets/services/music_production.jpg" alt="" loading="lazy">
         <div><div class="num">CASE 03 — MUSIC</div><h4>AI音楽制作</h4><p>作曲から配信・動画化までをAIで内製。BGMなどの楽曲制作にも対応。</p></div>
       </a>
+    </div>
+  </section>
+
+  <!-- EC AI use cases -->
+  <section id="ec-ai">
+    <div class="sec-label reveal">FOR E-COMMERCE</div>
+    <h2 class="sec-title reveal"><span class="w">自社の物販で、</span><span class="w"><span class="gt">AIはここまで使えた。</span></span></h2>
+    <p class="sec-desc reveal" style="margin-bottom:0.6rem;"><b>物販・EC事業者のためのAI活用実例</b></p>
+    <p class="sec-desc reveal">仕入れ、相場チェック、出品、在庫、経理。物販の毎日は、利益を生まない「調べる・写す・まとめる」作業で埋まりがちです。ISM LLCは自社でも物販を運営し、こうした作業をAIと自動化に置きかえてきました。以下は、私たちが自社で実際にやったことと、その結果です。同じ仕組みを、あなたの事業に合わせて作ります。</p>
+    <div class="uc-growth reveal">
+      <div class="lbl">RESULTS</div>
+      <div class="figs">
+        <div class="fig"><div class="k">利益</div><div class="v gt">約220%<small>増</small></div></div>
+        <div class="fig"><div class="k">販売件数</div><div class="v gt">約144%<small>増</small></div></div>
+        <div class="fig"><div class="k">利益率</div><div class="v gt">64.2%<small>（54.5%から）</small></div></div>
+      </div>
+      <p>自社物販の利益は約220%増、販売件数は約144%増になりました（2026年3月と10月の比較）。利益率も54.5%から64.2%に上がっています。</p>
+    </div>
+    <div class="uc-list">
+      <article class="uc reveal">
+        <div class="no">実例1</div>
+        <h3>仕入れ判断の一覧が、毎朝届く</h3>
+        <dl><dt>困りごと</dt><dd>候補を一つずつ開いて、売れた値段や送料・手数料を電卓で計算。気づけば半日が終わっていた。</dd><dt>やったこと</dt><dd>仕入れ候補を毎日自動で集め、利益の見込みと売れ行きを付けて並べた一覧が、毎朝届く仕組みを作りました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>候補探しと計算の時間を約80%削減。今は一覧を見て決めるだけです。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例2</div>
+        <h3>似ているけど別の商品を、AIがはじく</h3>
+        <dl><dt>困りごと</dt><dd>型番が似た別商品や、付属品・状態が違う商品の相場を拾ってしまう。</dd><dt>やったこと</dt><dd>似ているけれど別の商品や状態の違う商品をAIが見分けて、候補から外す仕組みを入れました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>確認の時間を約80%削減。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例3</div>
+        <h3>入札の判断を、開催前に一覧で</h3>
+        <dl><dt>困りごと</dt><dd>いくらまでなら利益が出るのか毎回計算が必要。当日はつい予算を超えてしまう。</dd><dt>やったこと</dt><dd>候補ごとに、いくらまでなら利益が出るかを開催前に一覧にする仕組みを作りました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>1回の開催で401件の候補を自動で判定。下調べの時間を約90%削減しました。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例4</div>
+        <h3>写真の補正と商品名づくりを、まとめて</h3>
+        <dl><dt>やったこと</dt><dd>写真の補正と商品名の下書きを、AIでまとめて作る仕組みを入れました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>1点あたりの出品時間を約80%削減。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例5</div>
+        <h3>売上集計と経理の「月末の山」をなくす</h3>
+        <dl><dt>やったこと</dt><dd>販売と仕入れの記録を自動で集計し、明細やレシートの取り込みも毎朝自動で動くようにしました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>年間2,500件を超える販売記録が入力なしで月別に集計。月末の作業時間を約80%削減。</dd></dl>
+      </article>
+    </div>
+    <div class="line-inq reveal" id="line-contact">
+      <div>
+        <h3>まずはこちらから、お気軽にお問い合わせください</h3>
+        <p>「この作業、AIでなんとかならない？」という段階で大丈夫です。いま困っている作業を、公式LINEでひとこと送ってください。AIでどこまで減らせそうか、お返事します。</p>
+      </div>
+      <a href="https://line.me/R/ti/p/@721esrjd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.2-3.3 2.2-4.8C22 6.6 17.5 3 12 3z"/></svg>公式LINEで問い合わせる</a>
     </div>
   </section>
 
