@@ -217,7 +217,11 @@ section { padding: 5rem 0; position: relative; }
 .answer::before { content: ''; position: absolute; top: -9px; left: 50%; width: 16px; height: 16px; transform: translateX(-50%) rotate(45deg); background: var(--bg); border-left: 1px solid var(--border-2); border-top: 1px solid var(--border-2); }
 .answer h3 { font-family: var(--serif); font-size: clamp(1.15rem, 3.6vw, 1.5rem); font-weight: 800; line-height: 1.6; margin-bottom: 0.5rem; }
 .answer p { color: #c4c9d4; font-size: 0.88rem; line-height: 1.95; }
-.answer .cta-row { display: flex; justify-content: center; margin-top: 1.2rem; }
+.answer .cta-row { display: flex; justify-content: center; margin-top: 1.2rem; gap: 0.7rem; flex-wrap: wrap; }
+.solve-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem; margin-bottom: 1.1rem; }
+.solve-tags span { font-size: 0.7rem; color: var(--gold-l); border: 1px solid var(--border-2); border-radius: 999px; padding: 0.16rem 0.55rem; background: rgba(212,175,106,0.06); }
+.solve-tags span::before { content: '✓ '; color: var(--gold); }
+@media (max-width: 560px) { .answer .cta-row .btn { width: 100%; padding: 0.95rem 1rem; font-size: 0.88rem; } }
 
 /* ===== Issue analysis ===== */
 .issue-data {
@@ -621,9 +625,10 @@ footer a:hover { color: var(--gold-l); }
     </div>
 
     <div class="answer reveal">
-      <h3><span class="w">まずは御社の業務を、</span><span class="w"><span class="gt">同じように分析します。</span></span></h3>
-      <p>「AIを入れてみたが定着しない」「システム会社に頼むと大げさになる」。<br class="pc">そんな会社こそ、効果の大きい小さな作業から始めるのが近道です。<br class="pc">どの作業をAIで減らせるか、無料で洗い出します。</p>
-      <div class="cta-row"><a class="btn primary" href="#contact">無料でAI業務診断を受ける</a></div>
+      <div class="solve-tags"><span>入力・転記</span><span>月末の経理</span><span>調べもの</span><span>見張り・確認</span><span>書類づくり</span><span>問い合わせ</span><span>属人化</span><span>集客・発信</span></div>
+      <h3><span class="w">この8つの課題、</span><span class="w"><span class="gt">すべて当社の</span></span><br><span class="w"><span class="gt">AIコンサルティングで</span></span><span class="w"><span class="gt">解決できます。</span></span></h3>
+      <p>御社の業務を同じように洗い出し、どれをAIに任せられるかを整理。<br class="pc">効果が大きく、すぐ試せる作業から順番に仕組みにしていきます。<br class="pc">「AIを入れてみたが定着しない」「システム会社に頼むと大げさになる」という会社こそ、お任せください。</p>
+      <div class="cta-row"><a class="btn primary" href="#contact">無料でAI業務診断を受ける</a><a class="btn ghost" href="#consulting">AIコンサルティングの内容を見る</a></div>
     </div>
   </section>
 
