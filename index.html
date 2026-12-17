@@ -217,6 +217,38 @@ section { padding: 5rem 0; position: relative; }
 .answer::before { content: ''; position: absolute; top: -9px; left: 50%; width: 16px; height: 16px; transform: translateX(-50%) rotate(45deg); background: var(--bg); border-left: 1px solid var(--border-2); border-top: 1px solid var(--border-2); }
 .answer h3 { font-family: var(--serif); font-size: clamp(1.15rem, 3.6vw, 1.5rem); font-weight: 800; line-height: 1.6; margin-bottom: 0.5rem; }
 .answer p { color: #c4c9d4; font-size: 0.88rem; line-height: 1.95; }
+.answer .cta-row { display: flex; justify-content: center; margin-top: 1.2rem; }
+
+/* ===== Issue analysis ===== */
+.issue-data {
+  display: grid; grid-template-columns: auto auto 1fr; gap: 1.6rem; align-items: center;
+  max-width: 860px; margin: 0 auto 2.4rem; padding: 1.5rem 1.8rem;
+  border: 1px solid var(--border-2); border-radius: 8px; background: var(--panel); position: relative; overflow: hidden;
+}
+.issue-data::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--grad); }
+.issue-data .st { text-align: center; }
+.issue-data .st .n { font-family: var(--latin); font-weight: 600; font-size: clamp(2.4rem, 7vw, 3.2rem); line-height: 1; }
+.issue-data .st .n small { font-size: 0.45em; margin-left: 0.1em; }
+.issue-data .st .l { font-size: 0.74rem; color: var(--muted); margin-top: 0.45rem; line-height: 1.6; }
+.issue-data .msg { font-size: 0.9rem; line-height: 1.95; color: #c4c9d4; border-left: 1px solid var(--border-2); padding-left: 1.6rem; }
+.issue-data .msg b { color: var(--text); }
+.issue-data .src { display: block; font-size: 0.68rem; color: var(--muted); margin-top: 0.5rem; line-height: 1.6; }
+@media (max-width: 720px) {
+  .issue-data { grid-template-columns: 1fr 1fr; gap: 1.1rem; padding: 1.3rem 1.1rem; }
+  .issue-data .msg { grid-column: 1 / -1; border-left: 0; padding-left: 0; border-top: 1px solid var(--border); padding-top: 1rem; }
+}
+.issues { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; }
+@media (max-width: 1000px) { .issues { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .issues { grid-template-columns: 1fr; } }
+.issue { border: 1px solid var(--border); background: var(--panel); border-radius: 6px; padding: 1.2rem 1.15rem 1.15rem; display: flex; flex-direction: column; }
+.issue .hd { display: flex; align-items: baseline; gap: 0.6rem; margin-bottom: 0.55rem; }
+.issue .no { font-family: var(--latin); font-size: 1.5rem; line-height: 1; color: var(--gold); }
+.issue .cat { font-family: var(--caps); font-size: 0.6rem; letter-spacing: 0.22em; color: var(--gold-d); }
+.issue h3 { font-family: var(--serif); font-size: 1.02rem; font-weight: 800; line-height: 1.55; margin-bottom: 0.5rem; }
+.issue .now { font-size: 0.78rem; color: var(--muted); line-height: 1.8; padding-bottom: 0.7rem; border-bottom: 1px dashed var(--border); }
+.issue .ai { font-size: 0.82rem; line-height: 1.85; color: #d6dae2; margin-top: 0.7rem; flex: 1; }
+.issue .ai b { display: block; font-family: var(--caps); font-size: 0.6rem; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 0.2rem; font-weight: 400; }
+.issue .proven { align-self: flex-start; margin-top: 0.8rem; font-size: 0.66rem; color: var(--gold-l); border: 1px solid var(--gold-d); border-radius: 999px; padding: 0.15rem 0.65rem; }
 
 /* ===== Consulting feature ===== */
 .feature {
@@ -520,22 +552,78 @@ footer a:hover { color: var(--gold-l); }
     <div><div class="num gt jp">最短<small>数日</small></div><div class="lbl">小さな業務から<br>スピード導入</div></div>
   </div>
 
-  <!-- Pains -->
+  <!-- Issue analysis -->
   <section id="pains">
-    <div class="sec-label reveal">PROBLEMS</div>
-    <h2 class="sec-title reveal"><span class="w">こんな<span class="gt">お悩み</span>、</span><span class="w">ありませんか？</span></h2>
+    <div class="sec-label reveal">ANALYSIS</div>
+    <h2 class="sec-title reveal"><span class="w">中小企業の業務課題を</span><span class="w">分析し、<span class="gt">AIで改善します。</span></span></h2>
     <div class="rule reveal"></div>
-    <div class="pains">
-      <div class="pain reveal"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></div><p>毎日のコピペ・転記・入力作業に何時間も取られている<small>Excel・管理画面・メールの往復</small></p></div>
-      <div class="pain reveal"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></div><p>AIを使いたいが、何から始めればいいか分からない<small>ChatGPTを入れたが定着しない</small></p></div>
-      <div class="pain reveal"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></div><p>人手が足りず、新しいことに手が回らない<small>採用しても教育に時間がかかる</small></p></div>
-      <div class="pain reveal"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></div><p>特定の人しか分からない「属人化」した業務がある<small>その人が休むと止まってしまう</small></p></div>
-      <div class="pain reveal"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></div><p>システム会社に頼むと高い・遅い・大げさになる<small>小さな改善を気軽に頼める先がない</small></p></div>
-      <div class="pain reveal"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></div><p>ネット販売の出品・価格調整・在庫管理が追いつかない<small>販路を増やしたいが手が足りない</small></p></div>
+    <p class="sec-desc reveal">人手不足、終わらない事務作業、あの人しか分からない仕事。<br class="pc">中小企業が抱えやすい業務課題を<b>8つの領域</b>に整理し、<br class="pc">それぞれAIでどう減らせるかをまとめました。</p>
+
+    <div class="issue-data reveal">
+      <div class="st"><div class="n gt">60.0<small>%</small></div><div class="l">人手が「不足している」<br>と答えた中小企業</div></div>
+      <div class="st"><div class="n gt">48.2<small>%</small></div><div class="l">そのうち、事業に<br>影響・支障が出ている</div></div>
+      <p class="msg">人を増やすのが難しい今、いちばんの近道は<b>「今いる人の作業を減らすこと」</b>。AIに任せられる仕事を見つけて、人は判断や接客など、人にしかできない仕事に集中できる形をつくります。<span class="src">出典：日本商工会議所・東京商工会議所「多様な人材の活躍等に関する調査」（2026年9月公表・2,654社回答）</span></p>
     </div>
+
+    <div class="issues">
+      <article class="issue reveal">
+        <div class="hd"><span class="no">01</span><span class="cat">DATA ENTRY</span></div>
+        <h3>転記・入力・コピペに追われる</h3>
+        <p class="now">注文・メール・紙の情報を、Excelや管理画面へ手で写している。</p>
+        <p class="ai"><b>AI SOLUTION</b>AIが内容を読み取り、台帳やExcelへ自動で記入。人は最後に確認するだけに。</p>
+        <span class="proven">自社で実証済み</span>
+      </article>
+      <article class="issue reveal">
+        <div class="hd"><span class="no">02</span><span class="cat">ACCOUNTING</span></div>
+        <h3>月末の集計・経理が山になる</h3>
+        <p class="now">売上や仕入れの集計、明細やレシートの整理が月末にまとめて押し寄せる。</p>
+        <p class="ai"><b>AI SOLUTION</b>販売・仕入れの記録を自動で集計し、明細の取り込みも毎日自動で。月末を待たずに数字が見える。</p>
+        <span class="proven">自社で実証済み</span>
+      </article>
+      <article class="issue reveal">
+        <div class="hd"><span class="no">03</span><span class="cat">RESEARCH</span></div>
+        <h3>調べもの・情報収集に時間がかかる</h3>
+        <p class="now">相場、競合、仕入れ先などを、毎回ひとつずつ開いて調べている。</p>
+        <p class="ai"><b>AI SOLUTION</b>必要な情報をAIが毎日集めて比較し、一覧にして届ける。見て決めるだけに。</p>
+        <span class="proven">自社で実証済み</span>
+      </article>
+      <article class="issue reveal">
+        <div class="hd"><span class="no">04</span><span class="cat">MONITORING</span></div>
+        <h3>確認・見張りに人が張りつく</h3>
+        <p class="now">在庫、数字の変化、ミスや異常がないか、人が何度も画面を見て確認している。</p>
+        <p class="ai"><b>AI SOLUTION</b>変化や異常をAIが見つけ、必要なときだけ通知。見張りのための時間をなくす。</p>
+        <span class="proven">自社で実証済み</span>
+      </article>
+      <article class="issue reveal">
+        <div class="hd"><span class="no">05</span><span class="cat">DOCUMENTS</span></div>
+        <h3>書類・文章づくりが終わらない</h3>
+        <p class="now">見積書、報告書、案内文、商品説明。白紙から書くたびに時間が消える。</p>
+        <p class="ai"><b>AI SOLUTION</b>ひな形と手元のデータから、AIが下書きを作成。人は直して仕上げるだけに。</p>
+      </article>
+      <article class="issue reveal">
+        <div class="hd"><span class="no">06</span><span class="cat">CUSTOMER</span></div>
+        <h3>問い合わせ対応で手が止まる</h3>
+        <p class="now">同じような質問への返信に追われ、本来の仕事が進まない。</p>
+        <p class="ai"><b>AI SOLUTION</b>よくある質問への返答案をAIが用意。対応の速さとそろった品質を両立。</p>
+      </article>
+      <article class="issue reveal">
+        <div class="hd"><span class="no">07</span><span class="cat">KNOWLEDGE</span></div>
+        <h3>「あの人しか分からない」仕事がある</h3>
+        <p class="now">やり方が担当者の頭の中だけにあり、休むと止まる。教えるのにも時間がかかる。</p>
+        <p class="ai"><b>AI SOLUTION</b>作業の手順をAIと一緒に言葉にして、誰でも引ける社内マニュアル・Q&amp;Aに。</p>
+      </article>
+      <article class="issue reveal">
+        <div class="hd"><span class="no">08</span><span class="cat">MARKETING</span></div>
+        <h3>集客・発信が続かない</h3>
+        <p class="now">SNSやホームページの更新が後回しになり、新しいお客様に届かない。</p>
+        <p class="ai"><b>AI SOLUTION</b>投稿文や紹介文の下書きをAIが作り、少ない手間で発信を続けられる形に。</p>
+      </article>
+    </div>
+
     <div class="answer reveal">
-      <h3>その作業、<span class="gt">AIと自動化で減らせます。</span></h3>
-      <p>私たちは同じ悩みを、自社の事業でAIを使って解決してきました。<br>「これってAI化できる？」という段階から、一緒に整理します。</p>
+      <h3><span class="w">まずは御社の業務を、</span><span class="w"><span class="gt">同じように分析します。</span></span></h3>
+      <p>「AIを入れてみたが定着しない」「システム会社に頼むと大げさになる」。<br class="pc">そんな会社こそ、効果の大きい小さな作業から始めるのが近道です。<br class="pc">どの作業をAIで減らせるか、無料で洗い出します。</p>
+      <div class="cta-row"><a class="btn primary" href="#contact">無料でAI業務診断を受ける</a></div>
     </div>
   </section>
 
