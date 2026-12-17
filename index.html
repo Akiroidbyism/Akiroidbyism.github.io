@@ -124,6 +124,7 @@ nav {
 .nav-links a.cta:hover { color: #1a1206; filter: brightness(1.08); }
 .nav-links a.line { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--gold-l); border: 1px solid var(--border-2); padding: 0.48rem 0.85rem; border-radius: 4px; font-family: 'Noto Sans JP', sans-serif; letter-spacing: 0.04em; font-weight: 700; }
 .nav-links a.line:hover { border-color: var(--gold); background: var(--panel-2); }
+@media (max-width: 1000px) { .nav-links { gap: 1rem; } .nav-links a { letter-spacing: 0.08em; } }
 @media (max-width: 760px) { .nav-links a:not(.cta):not(.line) { display: none; } .nav-links { gap: 0.5rem; } }
 
 /* ===== Buttons ===== */
@@ -457,10 +458,10 @@ footer a:hover { color: var(--gold-l); }
   <div class="nav-inner">
     <a class="nav-logo" href="#top" aria-label="ISM LLC トップへ"><img src="assets/brand/ism_logo_nav.png" alt="ISM"><span>LLC</span></a>
     <div class="nav-links">
-      <a href="#consulting">CONSULTING</a>
-      <a href="#case">CASE</a>
-      <a href="#services">SERVICES</a>
-      <a href="#faq">FAQ</a>
+      <a href="#case">BUSINESS</a>
+      <a href="#ec-ai">RESULTS</a>
+      <a href="#pains">PROPOSAL</a>
+      <a href="#consulting">SOLUTION</a>
       <a href="#company">COMPANY</a>
       <a class="line" href="https://line.me/R/ti/p/@721esrjd" target="_blank" rel="noopener" aria-label="公式LINEで相談"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.2-3.3 2.2-4.8C22 6.6 17.5 3 12 3z"/></svg><span>LINE</span></a>
       <a class="cta" href="#contact">無料相談</a>
@@ -542,7 +543,7 @@ footer a:hover { color: var(--gold-l); }
     </p>
     <div class="hero-cta">
       <a class="btn primary" href="#contact">無料でAI業務診断を受ける</a>
-      <a class="btn" href="#case">自社の導入事例を見る</a>
+      <a class="btn" href="#case">事業内容と実績を見る</a>
     </div>
     <p class="note"><span class="w"><b>相談・お見積りは無料</b></span><span class="sep">　／　</span><span class="w">2営業日以内にご返信します</span></p>
     <div class="sys"><span class="dot"></span>AI AUTOMATION — RUNNING 24/7</div>
@@ -556,9 +557,101 @@ footer a:hover { color: var(--gold-l); }
     <div><div class="num gt jp">最短<small>数日</small></div><div class="lbl">小さな業務から<br>スピード導入</div></div>
   </div>
 
+  <!-- Case study: EC (main business) -->
+  <section id="case">
+    <div class="sec-label reveal">OUR BUSINESS</div>
+    <h2 class="sec-title reveal">私たちの事業：<span class="gt">EC×AI物販</span></h2>
+    <p class="sec-desc reveal">私たちの主力事業そのものが、AI業務改善の実例です。<br>御社に提供するのは、ここで毎日動いている“実証済み”の仕組みです。</p>
+    <div class="case reveal">
+      <div class="img">
+        <img src="assets/services/ai_consulting.jpg" alt="EC×AI物販の自動運用" loading="lazy">
+        <div class="ribbon">MAIN BUSINESS — EC × AI</div>
+      </div>
+      <div>
+        <div class="tag">BUSINESS 01 — E-COMMERCE</div>
+        <h3><span class="w">5つの販路の</span><span class="w">出品・価格・在庫を、</span><br class="pc"><span class="w">AIが24時間まわす仕組み</span></h3>
+        <p class="lead">リサーチから出品・価格改定・再出品・売上の記帳まで、物販の作業をAIと自動化で置き換えました。人がやるのは「仕入れる」「発送する」などの判断と現物の作業だけです。</p>
+        <div class="ba">
+          <div class="col"><h4>BEFORE</h4><ul><li>出品・値下げを手作業で毎日</li><li>販路ごとに同じ作業を繰り返し</li><li>売上や在庫の集計に時間</li></ul></div>
+          <div class="mid">→</div>
+          <div class="col after"><h4>AFTER</h4><ul><li>価格改定・再出品が夜間に自動</li><li>5販路へ同じ商品を自動で反映</li><li>台帳・仕入れ候補を毎日自動作成</li></ul></div>
+        </div>
+        <div class="stores"><span>メルカリ</span><span>メルカリShops</span><span>ラクマ</span><span>ヤフーフリマ</span><span>ヤフオク!</span></div>
+        <a class="link-more" href="ai-commerce.html">EC×AI物販の詳細を見る →</a>
+      </div>
+    </div>
+
+    <div class="divs">
+      <a class="div-card reveal" href="ai-system.html">
+        <img src="assets/services/automation.jpg" alt="" loading="lazy">
+        <div><div class="num">BUSINESS 02 — SYSTEM</div><h4>システム開発・自動売買EA</h4><p>10年超のデータでの検証から、MT4/MT5での自動運用まで一気通貫で開発。</p></div>
+      </a>
+      <a class="div-card reveal" href="ai-music.html">
+        <img src="assets/services/music_production.jpg" alt="" loading="lazy">
+        <div><div class="num">BUSINESS 03 — MUSIC</div><h4>AI音楽制作</h4><p>作曲から配信・動画化までをAIで内製。BGMなどの楽曲制作にも対応。</p></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- EC AI use cases -->
+  <section id="ec-ai">
+    <div class="sec-label reveal">RESULTS</div>
+    <h2 class="sec-title reveal"><span class="w">自社の物販で、</span><span class="w"><span class="gt">AIはここまで使えた。</span></span></h2>
+    <p class="sec-desc reveal" style="margin-bottom:0.6rem;"><b>物販・EC事業者のためのAI活用実例</b></p>
+    <p class="sec-desc reveal">仕入れ、相場チェック、出品、在庫、経理。物販の毎日は、利益を生まない「調べる・写す・まとめる」作業で埋まりがちです。ISM LLCは自社でも物販を運営し、こうした作業をAIと自動化に置きかえてきました。以下は、私たちが自社で実際にやったことと、その結果です。同じ仕組みを、あなたの事業に合わせて作ります。</p>
+    <div class="uc-growth reveal">
+      <div class="lbl">RESULTS</div>
+      <div class="figs">
+        <div class="fig"><div class="k">利益</div><div class="v gt">約220%<small>増</small></div></div>
+        <div class="fig"><div class="k">販売件数</div><div class="v gt">約144%<small>増</small></div></div>
+        <div class="fig"><div class="k">利益率</div><div class="v gt">64.2%<small>（54.5%から）</small></div></div>
+      </div>
+      <p>自社物販の利益は約220%増、販売件数は約144%増になりました（2026年3月と10月の比較）。利益率も54.5%から64.2%に上がっています。</p>
+    </div>
+    <div class="uc-list">
+      <article class="uc reveal">
+        <div class="no">実例1</div>
+        <h3>仕入れ判断の一覧が、毎朝届く</h3>
+        <dl><dt>困りごと</dt><dd>候補を一つずつ開いて、売れた値段や送料・手数料を電卓で計算。気づけば半日が終わっていた。</dd><dt>やったこと</dt><dd>仕入れ候補を毎日自動で集め、利益の見込みと売れ行きを付けて並べた一覧が、毎朝届く仕組みを作りました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>候補探しと計算の時間を約80%削減。今は一覧を見て決めるだけです。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例2</div>
+        <h3>似ているけど別の商品を、AIがはじく</h3>
+        <dl><dt>困りごと</dt><dd>型番が似た別商品や、付属品・状態が違う商品の相場を拾ってしまう。</dd><dt>やったこと</dt><dd>似ているけれど別の商品や状態の違う商品をAIが見分けて、候補から外す仕組みを入れました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>確認の時間を約80%削減。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例3</div>
+        <h3>入札の判断を、開催前に一覧で</h3>
+        <dl><dt>困りごと</dt><dd>いくらまでなら利益が出るのか毎回計算が必要。当日はつい予算を超えてしまう。</dd><dt>やったこと</dt><dd>候補ごとに、いくらまでなら利益が出るかを開催前に一覧にする仕組みを作りました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>1回の開催で401件の候補を自動で判定。下調べの時間を約90%削減しました。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例4</div>
+        <h3>写真の補正と商品名づくりを、まとめて</h3>
+        <dl><dt>やったこと</dt><dd>写真の補正と商品名の下書きを、AIでまとめて作る仕組みを入れました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>1点あたりの出品時間を約80%削減。</dd></dl>
+      </article>
+      <article class="uc reveal">
+        <div class="no">実例5</div>
+        <h3>売上集計と経理の「月末の山」をなくす</h3>
+        <dl><dt>やったこと</dt><dd>販売と仕入れの記録を自動で集計し、明細やレシートの取り込みも毎朝自動で動くようにしました。</dd></dl>
+        <dl class="res"><dt>結果</dt><dd>年間2,500件を超える販売記録が入力なしで月別に集計。月末の作業時間を約80%削減。</dd></dl>
+      </article>
+    </div>
+    <div class="line-inq reveal" id="line-contact">
+      <div>
+        <h3>まずはこちらから、お気軽にお問い合わせください</h3>
+        <p>「この作業、AIでなんとかならない？」という段階で大丈夫です。いま困っている作業を、公式LINEでひとこと送ってください。AIでどこまで減らせそうか、お返事します。</p>
+      </div>
+      <a href="https://line.me/R/ti/p/@721esrjd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.2-3.3 2.2-4.8C22 6.6 17.5 3 12 3z"/></svg>公式LINEで問い合わせる</a>
+    </div>
+  </section>
+
   <!-- Issue analysis -->
   <section id="pains">
-    <div class="sec-label reveal">ANALYSIS</div>
+    <div class="sec-label reveal">PROPOSAL</div>
     <h2 class="sec-title reveal"><span class="w">中小企業の業務課題を</span><span class="w">分析し、<span class="gt">AIで改善します。</span></span></h2>
     <div class="rule reveal"></div>
     <p class="sec-desc reveal">人手不足、終わらない事務作業、あの人しか分からない仕事。<br class="pc">中小企業が抱えやすい業務課題から、<b>私たちが自社でAIを使って実際に解決してきた8つ</b>を選びました。</p>
@@ -638,7 +731,7 @@ footer a:hover { color: var(--gold-l); }
 
   <!-- Consulting (main offer) -->
   <section id="consulting">
-    <div class="sec-label reveal">MAIN SERVICE</div>
+    <div class="sec-label reveal">SOLUTION</div>
     <h2 class="sec-title reveal">AI業務改善・<span class="gt">導入コンサルティング</span></h2>
     <p class="sec-desc reveal">「AIの話」ではなく、<b>御社の毎日の作業がどれだけ減るか</b>から考えます。<br>業務の洗い出しから、仕組みづくり・定着・運用まで一貫して伴走します。</p>
     <div class="feature reveal">
@@ -656,98 +749,6 @@ footer a:hover { color: var(--gold-l); }
         <li><span class="arrow">→</span><div><div class="ex-h">DOCUMENTS</div><b>文章・資料づくり</b>をAIで時短<br>商品説明・案内文・報告書の下書きをAIが作成</div></li>
         <li><span class="arrow">→</span><div><div class="ex-h">MONITORING</div><b>確認・見張り作業</b>を無人化<br>異常や変化をAIが見つけて、必要なときだけ通知</div></li>
       </ul>
-    </div>
-  </section>
-
-  <!-- Case study: EC (main business) -->
-  <section id="case">
-    <div class="sec-label reveal">CASE STUDY</div>
-    <h2 class="sec-title reveal">導入事例：<span class="gt">自社のEC×AI物販</span></h2>
-    <p class="sec-desc reveal">私たちの主力事業そのものが、AI業務改善の実例です。<br>御社に提供するのは、ここで毎日動いている“実証済み”の仕組みです。</p>
-    <div class="case reveal">
-      <div class="img">
-        <img src="assets/services/ai_consulting.jpg" alt="EC×AI物販の自動運用" loading="lazy">
-        <div class="ribbon">MAIN BUSINESS — EC × AI</div>
-      </div>
-      <div>
-        <div class="tag">CASE 01 — E-COMMERCE</div>
-        <h3><span class="w">5つの販路の</span><span class="w">出品・価格・在庫を、</span><br class="pc"><span class="w">AIが24時間まわす仕組み</span></h3>
-        <p class="lead">リサーチから出品・価格改定・再出品・売上の記帳まで、物販の作業をAIと自動化で置き換えました。人がやるのは「仕入れる」「発送する」などの判断と現物の作業だけです。</p>
-        <div class="ba">
-          <div class="col"><h4>BEFORE</h4><ul><li>出品・値下げを手作業で毎日</li><li>販路ごとに同じ作業を繰り返し</li><li>売上や在庫の集計に時間</li></ul></div>
-          <div class="mid">→</div>
-          <div class="col after"><h4>AFTER</h4><ul><li>価格改定・再出品が夜間に自動</li><li>5販路へ同じ商品を自動で反映</li><li>台帳・仕入れ候補を毎日自動作成</li></ul></div>
-        </div>
-        <div class="stores"><span>メルカリ</span><span>メルカリShops</span><span>ラクマ</span><span>ヤフーフリマ</span><span>ヤフオク!</span></div>
-        <a class="link-more" href="ai-commerce.html">EC×AI物販の詳細を見る →</a>
-      </div>
-    </div>
-
-    <div class="divs">
-      <a class="div-card reveal" href="ai-system.html">
-        <img src="assets/services/automation.jpg" alt="" loading="lazy">
-        <div><div class="num">CASE 02 — SYSTEM</div><h4>システム開発・自動売買EA</h4><p>10年超のデータでの検証から、MT4/MT5での自動運用まで一気通貫で開発。</p></div>
-      </a>
-      <a class="div-card reveal" href="ai-music.html">
-        <img src="assets/services/music_production.jpg" alt="" loading="lazy">
-        <div><div class="num">CASE 03 — MUSIC</div><h4>AI音楽制作</h4><p>作曲から配信・動画化までをAIで内製。BGMなどの楽曲制作にも対応。</p></div>
-      </a>
-    </div>
-  </section>
-
-  <!-- EC AI use cases -->
-  <section id="ec-ai">
-    <div class="sec-label reveal">FOR E-COMMERCE</div>
-    <h2 class="sec-title reveal"><span class="w">自社の物販で、</span><span class="w"><span class="gt">AIはここまで使えた。</span></span></h2>
-    <p class="sec-desc reveal" style="margin-bottom:0.6rem;"><b>物販・EC事業者のためのAI活用実例</b></p>
-    <p class="sec-desc reveal">仕入れ、相場チェック、出品、在庫、経理。物販の毎日は、利益を生まない「調べる・写す・まとめる」作業で埋まりがちです。ISM LLCは自社でも物販を運営し、こうした作業をAIと自動化に置きかえてきました。以下は、私たちが自社で実際にやったことと、その結果です。同じ仕組みを、あなたの事業に合わせて作ります。</p>
-    <div class="uc-growth reveal">
-      <div class="lbl">RESULTS</div>
-      <div class="figs">
-        <div class="fig"><div class="k">利益</div><div class="v gt">約220%<small>増</small></div></div>
-        <div class="fig"><div class="k">販売件数</div><div class="v gt">約144%<small>増</small></div></div>
-        <div class="fig"><div class="k">利益率</div><div class="v gt">64.2%<small>（54.5%から）</small></div></div>
-      </div>
-      <p>自社物販の利益は約220%増、販売件数は約144%増になりました（2026年3月と10月の比較）。利益率も54.5%から64.2%に上がっています。</p>
-    </div>
-    <div class="uc-list">
-      <article class="uc reveal">
-        <div class="no">実例1</div>
-        <h3>仕入れ判断の一覧が、毎朝届く</h3>
-        <dl><dt>困りごと</dt><dd>候補を一つずつ開いて、売れた値段や送料・手数料を電卓で計算。気づけば半日が終わっていた。</dd><dt>やったこと</dt><dd>仕入れ候補を毎日自動で集め、利益の見込みと売れ行きを付けて並べた一覧が、毎朝届く仕組みを作りました。</dd></dl>
-        <dl class="res"><dt>結果</dt><dd>候補探しと計算の時間を約80%削減。今は一覧を見て決めるだけです。</dd></dl>
-      </article>
-      <article class="uc reveal">
-        <div class="no">実例2</div>
-        <h3>似ているけど別の商品を、AIがはじく</h3>
-        <dl><dt>困りごと</dt><dd>型番が似た別商品や、付属品・状態が違う商品の相場を拾ってしまう。</dd><dt>やったこと</dt><dd>似ているけれど別の商品や状態の違う商品をAIが見分けて、候補から外す仕組みを入れました。</dd></dl>
-        <dl class="res"><dt>結果</dt><dd>確認の時間を約80%削減。</dd></dl>
-      </article>
-      <article class="uc reveal">
-        <div class="no">実例3</div>
-        <h3>入札の判断を、開催前に一覧で</h3>
-        <dl><dt>困りごと</dt><dd>いくらまでなら利益が出るのか毎回計算が必要。当日はつい予算を超えてしまう。</dd><dt>やったこと</dt><dd>候補ごとに、いくらまでなら利益が出るかを開催前に一覧にする仕組みを作りました。</dd></dl>
-        <dl class="res"><dt>結果</dt><dd>1回の開催で401件の候補を自動で判定。下調べの時間を約90%削減しました。</dd></dl>
-      </article>
-      <article class="uc reveal">
-        <div class="no">実例4</div>
-        <h3>写真の補正と商品名づくりを、まとめて</h3>
-        <dl><dt>やったこと</dt><dd>写真の補正と商品名の下書きを、AIでまとめて作る仕組みを入れました。</dd></dl>
-        <dl class="res"><dt>結果</dt><dd>1点あたりの出品時間を約80%削減。</dd></dl>
-      </article>
-      <article class="uc reveal">
-        <div class="no">実例5</div>
-        <h3>売上集計と経理の「月末の山」をなくす</h3>
-        <dl><dt>やったこと</dt><dd>販売と仕入れの記録を自動で集計し、明細やレシートの取り込みも毎朝自動で動くようにしました。</dd></dl>
-        <dl class="res"><dt>結果</dt><dd>年間2,500件を超える販売記録が入力なしで月別に集計。月末の作業時間を約80%削減。</dd></dl>
-      </article>
-    </div>
-    <div class="line-inq reveal" id="line-contact">
-      <div>
-        <h3>まずはこちらから、お気軽にお問い合わせください</h3>
-        <p>「この作業、AIでなんとかならない？」という段階で大丈夫です。いま困っている作業を、公式LINEでひとこと送ってください。AIでどこまで減らせそうか、お返事します。</p>
-      </div>
-      <a href="https://line.me/R/ti/p/@721esrjd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.2-3.3 2.2-4.8C22 6.6 17.5 3 12 3z"/></svg>公式LINEで問い合わせる</a>
     </div>
   </section>
 
